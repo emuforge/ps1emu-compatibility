@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "ps1emu",
+  "system": "ps1",
+  "system_name": "PlayStation",
+  "about": "A PlayStation emulator in Rust, written from scratch with its own BIOS.",
+  "source": "emuforge/ps1emu",
+  "docs": "/ps1emu/",
+  "media": "/ps1emu-compatibility/"
+}
