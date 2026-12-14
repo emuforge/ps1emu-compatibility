@@ -1,1 +1,5349 @@
-[]
+[
+  {
+    "id": "007-racing",
+    "name": "007 Racing"
+  },
+  {
+    "id": "007-the-world-is-not-enough",
+    "name": "007 - The World Is Not Enough"
+  },
+  {
+    "id": "007-tomorrow-never-dies",
+    "name": "007 - Tomorrow Never Dies"
+  },
+  {
+    "id": "16-tales-1",
+    "name": "16 Tales 1"
+  },
+  {
+    "id": "16-tales-2",
+    "name": "16 Tales 2"
+  },
+  {
+    "id": "16-tales-3",
+    "name": "16 Tales 3"
+  },
+  {
+    "id": "16-tales-4",
+    "name": "16 Tales 4"
+  },
+  {
+    "id": "1xtreme",
+    "name": "1Xtreme"
+  },
+  {
+    "id": "2xtreme",
+    "name": "2Xtreme"
+  },
+  {
+    "id": "3d-baseball",
+    "name": "3D Baseball"
+  },
+  {
+    "id": "3d-lemmings",
+    "name": "3D Lemmings"
+  },
+  {
+    "id": "3xtreme",
+    "name": "3Xtreme"
+  },
+  {
+    "id": "40-winks",
+    "name": "40 Winks"
+  },
+  {
+    "id": "a-train-trains-power-money",
+    "name": "A-Train - Trains, Power, Money"
+  },
+  {
+    "id": "ace-combat-2",
+    "name": "Ace Combat 2"
+  },
+  {
+    "id": "ace-combat-3-electrosphere",
+    "name": "Ace Combat 3 - Electrosphere"
+  },
+  {
+    "id": "aces-of-the-air",
+    "name": "Aces of the Air"
+  },
+  {
+    "id": "action-bass",
+    "name": "Action Bass"
+  },
+  {
+    "id": "action-man-operation-extreme",
+    "name": "Action Man - Operation Extreme"
+  },
+  {
+    "id": "activision-classics",
+    "name": "Activision Classics"
+  },
+  {
+    "id": "adidas-power-soccer",
+    "name": "Adidas Power Soccer"
+  },
+  {
+    "id": "adidas-power-soccer-98",
+    "name": "Adidas Power Soccer 98"
+  },
+  {
+    "id": "advanced-dungeons-and-dragons-iron-and-blood-warriors-of-ravenlo",
+    "name": "Advanced Dungeons & Dragons - Iron & Blood - Warriors of Ravenloft"
+  },
+  {
+    "id": "agile-warrior-f-111x",
+    "name": "Agile Warrior - F-111X"
+  },
+  {
+    "id": "air-combat",
+    "name": "Air Combat"
+  },
+  {
+    "id": "air-hockey",
+    "name": "Air Hockey"
+  },
+  {
+    "id": "akuji-the-heartless",
+    "name": "Akuji the Heartless"
+  },
+  {
+    "id": "alexi-lalas-international-soccer",
+    "name": "Alexi Lalas International Soccer"
+  },
+  {
+    "id": "alien-resurrection",
+    "name": "Alien Resurrection"
+  },
+  {
+    "id": "alien-trilogy",
+    "name": "Alien Trilogy"
+  },
+  {
+    "id": "all-star-baseball-97-featuring-frank-thomas",
+    "name": "All-Star Baseball 97 featuring Frank Thomas"
+  },
+  {
+    "id": "all-star-racing",
+    "name": "All Star Racing"
+  },
+  {
+    "id": "all-star-racing-2",
+    "name": "All Star Racing 2"
+  },
+  {
+    "id": "all-star-slammin-d-ball",
+    "name": "All-Star Slammin' D-Ball"
+  },
+  {
+    "id": "allied-general",
+    "name": "Allied General"
+  },
+  {
+    "id": "alone-in-the-dark-one-eyed-jacks-revenge",
+    "name": "Alone in the Dark - One-Eyed Jack's Revenge"
+  },
+  {
+    "id": "alone-in-the-dark-the-new-nightmare",
+    "name": "Alone in the Dark - The New Nightmare"
+  },
+  {
+    "id": "alundra",
+    "name": "Alundra"
+  },
+  {
+    "id": "alundra-2-a-new-legend-begins",
+    "name": "Alundra 2 - A New Legend Begins"
+  },
+  {
+    "id": "american-pool",
+    "name": "American Pool"
+  },
+  {
+    "id": "andretti-racing",
+    "name": "Andretti Racing"
+  },
+  {
+    "id": "animaniacs-ten-pin-alley",
+    "name": "Animaniacs - Ten Pin Alley"
+  },
+  {
+    "id": "animorphs-shattered-reality",
+    "name": "Animorphs - Shattered Reality"
+  },
+  {
+    "id": "ape-escape",
+    "name": "Ape Escape"
+  },
+  {
+    "id": "apocalypse",
+    "name": "Apocalypse"
+  },
+  {
+    "id": "aquanauts-holiday",
+    "name": "Aquanaut's Holiday"
+  },
+  {
+    "id": "arc-the-lad-collection-arc-arena-monster-tournament",
+    "name": "Arc the Lad Collection - Arc Arena - Monster Tournament"
+  },
+  {
+    "id": "arc-the-lad-collection-arc-the-lad",
+    "name": "Arc the Lad Collection - Arc the Lad"
+  },
+  {
+    "id": "arc-the-lad-collection-arc-the-lad-ii",
+    "name": "Arc the Lad Collection - Arc the Lad II"
+  },
+  {
+    "id": "arc-the-lad-collection-arc-the-lad-iii",
+    "name": "Arc the Lad Collection - Arc the Lad III"
+  },
+  {
+    "id": "arcade-party-pak",
+    "name": "Arcade Party Pak"
+  },
+  {
+    "id": "arcades-greatest-hits-the-atari-collection-1",
+    "name": "Arcade's Greatest Hits - The Atari Collection 1"
+  },
+  {
+    "id": "arcades-greatest-hits-the-atari-collection-2",
+    "name": "Arcade's Greatest Hits - The Atari Collection 2"
+  },
+  {
+    "id": "arcades-greatest-hits-the-midway-collection-2",
+    "name": "Arcade's Greatest Hits - The Midway Collection 2"
+  },
+  {
+    "id": "area-51",
+    "name": "Area 51"
+  },
+  {
+    "id": "armored-core",
+    "name": "Armored Core"
+  },
+  {
+    "id": "armored-core-master-of-arena",
+    "name": "Armored Core - Master of Arena"
+  },
+  {
+    "id": "armored-core-project-phantasma",
+    "name": "Armored Core - Project Phantasma"
+  },
+  {
+    "id": "armorines-project-s-w-a-r-m",
+    "name": "Armorines - Project S.W.A.R.M."
+  },
+  {
+    "id": "army-men-3d",
+    "name": "Army Men 3D"
+  },
+  {
+    "id": "army-men-air-attack",
+    "name": "Army Men - Air Attack"
+  },
+  {
+    "id": "army-men-air-attack-2",
+    "name": "Army Men - Air Attack 2"
+  },
+  {
+    "id": "army-men-green-rogue",
+    "name": "Army Men - Green Rogue"
+  },
+  {
+    "id": "army-men-sarges-heroes",
+    "name": "Army Men - Sarge's Heroes"
+  },
+  {
+    "id": "army-men-sarges-heroes-2",
+    "name": "Army Men - Sarge's Heroes 2"
+  },
+  {
+    "id": "army-men-world-war",
+    "name": "Army Men - World War"
+  },
+  {
+    "id": "army-men-world-war-final-front",
+    "name": "Army Men - World War - Final Front"
+  },
+  {
+    "id": "army-men-world-war-land-sea-air",
+    "name": "Army Men - World War - Land, Sea, Air"
+  },
+  {
+    "id": "army-men-world-war-team-assault",
+    "name": "Army Men - World War - Team Assault"
+  },
+  {
+    "id": "arthur-ready-to-race",
+    "name": "Arthur! Ready to Race"
+  },
+  {
+    "id": "assault-retribution",
+    "name": "Assault - Retribution"
+  },
+  {
+    "id": "assault-rigs",
+    "name": "Assault Rigs",
+    "known": [
+      {
+        "problem": "no-picture"
+      }
+    ]
+  },
+  {
+    "id": "asteroids",
+    "name": "Asteroids"
+  },
+  {
+    "id": "atari-anniversary-edition-redux",
+    "name": "Atari Anniversary Edition Redux"
+  },
+  {
+    "id": "atv-mania",
+    "name": "ATV Mania"
+  },
+  {
+    "id": "atv-quad-power-racing",
+    "name": "ATV - Quad Power Racing"
+  },
+  {
+    "id": "atv-racers",
+    "name": "ATV Racers"
+  },
+  {
+    "id": "austin-powers-pinball",
+    "name": "Austin Powers Pinball"
+  },
+  {
+    "id": "auto-destruct",
+    "name": "Auto Destruct"
+  },
+  {
+    "id": "azure-dreams",
+    "name": "Azure Dreams"
+  },
+  {
+    "id": "backstreet-billiards",
+    "name": "Backstreet Billiards"
+  },
+  {
+    "id": "baldies",
+    "name": "Baldies"
+  },
+  {
+    "id": "ball-breakers",
+    "name": "Ball Breakers"
+  },
+  {
+    "id": "ballblazer-champions",
+    "name": "Ballblazer Champions"
+  },
+  {
+    "id": "ballerburg-castle-chaos",
+    "name": "Ballerburg - Castle Chaos"
+  },
+  {
+    "id": "ballistic",
+    "name": "Ballistic"
+  },
+  {
+    "id": "barbie-explorer",
+    "name": "Barbie - Explorer"
+  },
+  {
+    "id": "barbie-gotta-have-games",
+    "name": "Barbie - Gotta Have Games"
+  },
+  {
+    "id": "barbie-race-and-ride",
+    "name": "Barbie - Race & Ride"
+  },
+  {
+    "id": "barbie-super-sports",
+    "name": "Barbie - Super Sports"
+  },
+  {
+    "id": "bases-loaded-96-double-header",
+    "name": "Bases Loaded '96 - Double Header"
+  },
+  {
+    "id": "bass-landing",
+    "name": "Bass Landing"
+  },
+  {
+    "id": "bass-rise",
+    "name": "Bass Rise"
+  },
+  {
+    "id": "batman-and-robin",
+    "name": "Batman & Robin"
+  },
+  {
+    "id": "batman-beyond-return-of-the-joker",
+    "name": "Batman Beyond - Return of the Joker",
+    "known": [
+      {
+        "problem": "no-picture"
+      }
+    ]
+  },
+  {
+    "id": "batman-forever-the-arcade-game",
+    "name": "Batman Forever - The Arcade Game"
+  },
+  {
+    "id": "batman-gotham-city-racer",
+    "name": "Batman - Gotham City Racer"
+  },
+  {
+    "id": "battle-arena-toshinden",
+    "name": "Battle Arena Toshinden"
+  },
+  {
+    "id": "battle-arena-toshinden-2",
+    "name": "Battle Arena Toshinden 2"
+  },
+  {
+    "id": "battle-arena-toshinden-3",
+    "name": "Battle Arena Toshinden 3"
+  },
+  {
+    "id": "battle-hunter",
+    "name": "Battle Hunter"
+  },
+  {
+    "id": "battle-stations",
+    "name": "Battle Stations"
+  },
+  {
+    "id": "battlesport",
+    "name": "BattleSport"
+  },
+  {
+    "id": "battletanx-global-assault",
+    "name": "BattleTanx - Global Assault"
+  },
+  {
+    "id": "beast-wars-transformers",
+    "name": "Beast Wars - Transformers"
+  },
+  {
+    "id": "beyblade",
+    "name": "Beyblade"
+  },
+  {
+    "id": "beyond-the-beyond",
+    "name": "Beyond the Beyond"
+  },
+  {
+    "id": "big-air",
+    "name": "Big Air"
+  },
+  {
+    "id": "big-bass-fishing",
+    "name": "Big Bass Fishing"
+  },
+  {
+    "id": "big-bass-world-championship",
+    "name": "Big Bass World Championship"
+  },
+  {
+    "id": "big-league-slugger-baseball",
+    "name": "Big League Slugger Baseball"
+  },
+  {
+    "id": "big-ol-bass-2",
+    "name": "Big Ol' Bass 2"
+  },
+  {
+    "id": "big-strike-bowling",
+    "name": "Big Strike Bowling"
+  },
+  {
+    "id": "billiards",
+    "name": "Billiards"
+  },
+  {
+    "id": "bio-f-r-e-a-k-s",
+    "name": "Bio F.R.E.A.K.S."
+  },
+  {
+    "id": "black-bass-with-blue-marlin",
+    "name": "Black Bass with Blue Marlin"
+  },
+  {
+    "id": "black-dawn",
+    "name": "Black Dawn"
+  },
+  {
+    "id": "blade",
+    "name": "Blade"
+  },
+  {
+    "id": "blast-chamber",
+    "name": "Blast Chamber"
+  },
+  {
+    "id": "blast-lacrosse",
+    "name": "Blast Lacrosse"
+  },
+  {
+    "id": "blast-radius",
+    "name": "Blast Radius"
+  },
+  {
+    "id": "blaster-master-blasting-again",
+    "name": "Blaster Master - Blasting Again"
+  },
+  {
+    "id": "blasto",
+    "name": "Blasto"
+  },
+  {
+    "id": "blazing-dragons",
+    "name": "Blazing Dragons"
+  },
+  {
+    "id": "blockids",
+    "name": "Blockids"
+  },
+  {
+    "id": "blood-omen-legacy-of-kain",
+    "name": "Blood Omen - Legacy of Kain"
+  },
+  {
+    "id": "bloody-roar",
+    "name": "Bloody Roar"
+  },
+  {
+    "id": "bloody-roar-ii",
+    "name": "Bloody Roar II"
+  },
+  {
+    "id": "blues-clues-blues-big-musical",
+    "name": "Blue's Clues - Blue's Big Musical"
+  },
+  {
+    "id": "bob-the-builder-can-we-fix-it",
+    "name": "Bob the Builder - Can We Fix It"
+  },
+  {
+    "id": "bogey-dead-6",
+    "name": "Bogey Dead 6"
+  },
+  {
+    "id": "bomberman-fantasy-race",
+    "name": "Bomberman Fantasy Race"
+  },
+  {
+    "id": "bomberman-party-edition",
+    "name": "Bomberman - Party Edition"
+  },
+  {
+    "id": "bomberman-world",
+    "name": "Bomberman World"
+  },
+  {
+    "id": "boombots",
+    "name": "BoomBots"
+  },
+  {
+    "id": "bottom-of-the-9th",
+    "name": "Bottom of the 9th"
+  },
+  {
+    "id": "bottom-of-the-9th-97",
+    "name": "Bottom of the 9th '97"
+  },
+  {
+    "id": "bottom-of-the-9th-99",
+    "name": "Bottom of the 9th '99"
+  },
+  {
+    "id": "bowling",
+    "name": "Bowling"
+  },
+  {
+    "id": "boxing",
+    "name": "Boxing"
+  },
+  {
+    "id": "brahma-force-the-assault-on-beltlogger-9",
+    "name": "Brahma Force - The Assault on Beltlogger 9"
+  },
+  {
+    "id": "braindead-13",
+    "name": "BrainDead 13"
+  },
+  {
+    "id": "bratz-dress-up-get-down-and-be-a-bratz-superstar",
+    "name": "Bratz - Dress Up, Get Down and Be a Bratz Superstar!"
+  },
+  {
+    "id": "brave-fencer-musashi",
+    "name": "Brave Fencer Musashi"
+  },
+  {
+    "id": "bravo-air-race",
+    "name": "Bravo Air Race"
+  },
+  {
+    "id": "breakout",
+    "name": "Breakout"
+  },
+  {
+    "id": "breath-of-fire-iii",
+    "name": "Breath of Fire III"
+  },
+  {
+    "id": "breath-of-fire-iv",
+    "name": "Breath of Fire IV"
+  },
+  {
+    "id": "brigandine-the-legend-of-forsena",
+    "name": "Brigandine - The Legend of Forsena"
+  },
+  {
+    "id": "broken-helix",
+    "name": "Broken Helix"
+  },
+  {
+    "id": "broken-sword-ii-the-smoking-mirror",
+    "name": "Broken Sword II - The Smoking Mirror"
+  },
+  {
+    "id": "broken-sword-the-shadow-of-the-templars",
+    "name": "Broken Sword - The Shadow of the Templars"
+  },
+  {
+    "id": "brunswick-circuit-pro-bowling",
+    "name": "Brunswick Circuit Pro Bowling"
+  },
+  {
+    "id": "brunswick-circuit-pro-bowling-2",
+    "name": "Brunswick Circuit Pro Bowling 2"
+  },
+  {
+    "id": "bubble-bobble-also-featuring-rainbow-islands",
+    "name": "Bubble Bobble also featuring Rainbow Islands"
+  },
+  {
+    "id": "bubsy-3d-furbitten-planet",
+    "name": "Bubsy 3D - Furbitten Planet"
+  },
+  {
+    "id": "bugriders-the-race-of-kings",
+    "name": "Bugriders - The Race of Kings"
+  },
+  {
+    "id": "bugs-bunny-and-taz-time-busters",
+    "name": "Bugs Bunny & Taz - Time Busters"
+  },
+  {
+    "id": "bugs-bunny-lost-in-time",
+    "name": "Bugs Bunny - Lost in Time"
+  },
+  {
+    "id": "builders-block",
+    "name": "Builder's Block"
+  },
+  {
+    "id": "burning-road",
+    "name": "Burning Road"
+  },
+  {
+    "id": "burstrick-wake-boarding",
+    "name": "BursTrick - Wake Boarding!!"
+  },
+  {
+    "id": "bushido-blade",
+    "name": "Bushido Blade"
+  },
+  {
+    "id": "bushido-blade-2",
+    "name": "Bushido Blade 2"
+  },
+  {
+    "id": "bust-a-groove",
+    "name": "Bust A Groove"
+  },
+  {
+    "id": "bust-a-groove-2",
+    "name": "Bust A Groove 2"
+  },
+  {
+    "id": "bust-a-move-2-arcade-edition",
+    "name": "Bust-A-Move 2 - Arcade Edition"
+  },
+  {
+    "id": "bust-a-move-4",
+    "name": "Bust-A-Move 4"
+  },
+  {
+    "id": "bust-a-move-99",
+    "name": "Bust-A-Move '99"
+  },
+  {
+    "id": "buster-bros-collection",
+    "name": "Buster Bros. Collection"
+  },
+  {
+    "id": "c-12-final-resistance",
+    "name": "C-12 - Final Resistance"
+  },
+  {
+    "id": "c-the-contra-adventure",
+    "name": "C - The Contra Adventure"
+  },
+  {
+    "id": "cabelas-big-game-hunter-ultimate-challenge",
+    "name": "Cabela's Big Game Hunter - Ultimate Challenge"
+  },
+  {
+    "id": "cabelas-ultimate-deer-hunt-open-season",
+    "name": "Cabela's Ultimate Deer Hunt - Open Season"
+  },
+  {
+    "id": "caesars-palace",
+    "name": "Caesars Palace"
+  },
+  {
+    "id": "caesars-palace-2000-millennium-gold-edition",
+    "name": "Caesars Palace 2000 - Millennium Gold Edition"
+  },
+  {
+    "id": "caesars-palace-ii",
+    "name": "Caesars Palace II"
+  },
+  {
+    "id": "calamity-1-the-natural-world",
+    "name": "Calamity 1 - The Natural World"
+  },
+  {
+    "id": "calamity-2-people-and-traditions",
+    "name": "Calamity 2 - People and Traditions",
+    "pictures": false
+  },
+  {
+    "id": "calamity-3-around-the-world",
+    "name": "Calamity 3 - Around the World",
+    "pictures": false
+  },
+  {
+    "id": "calis-geo-tools",
+    "name": "Cali's Geo Tools"
+  },
+  {
+    "id": "capcom-vs-snk-pro",
+    "name": "Capcom vs. SNK Pro"
+  },
+  {
+    "id": "car-and-driver-presents-grand-tour-racing-98",
+    "name": "Car and Driver Presents - Grand Tour Racing '98"
+  },
+  {
+    "id": "card-games",
+    "name": "Card Games"
+  },
+  {
+    "id": "cardinal-syn",
+    "name": "Cardinal Syn"
+  },
+  {
+    "id": "carnage-heart",
+    "name": "Carnage Heart"
+  },
+  {
+    "id": "cart-world-series",
+    "name": "CART World Series"
+  },
+  {
+    "id": "casper",
+    "name": "Casper"
+  },
+  {
+    "id": "casper-friends-around-the-world",
+    "name": "Casper - Friends Around the World"
+  },
+  {
+    "id": "castlevania-chronicles",
+    "name": "Castlevania Chronicles"
+  },
+  {
+    "id": "castlevania-symphony-of-the-night",
+    "name": "Castlevania - Symphony of the Night"
+  },
+  {
+    "id": "castrol-honda-superbike-racing",
+    "name": "Castrol Honda Superbike Racing"
+  },
+  {
+    "id": "centipede",
+    "name": "Centipede"
+  },
+  {
+    "id": "championship-bass",
+    "name": "Championship Bass"
+  },
+  {
+    "id": "championship-motocross-2001-featuring-ricky-carmichael",
+    "name": "Championship Motocross 2001 featuring Ricky Carmichael"
+  },
+  {
+    "id": "championship-motocross-featuring-ricky-carmichael",
+    "name": "Championship Motocross featuring Ricky Carmichael"
+  },
+  {
+    "id": "championship-surfer",
+    "name": "Championship Surfer"
+  },
+  {
+    "id": "chess",
+    "name": "Chess"
+  },
+  {
+    "id": "chessmaster-ii",
+    "name": "Chessmaster II"
+  },
+  {
+    "id": "chicken-run",
+    "name": "Chicken Run"
+  },
+  {
+    "id": "chocobo-racing",
+    "name": "Chocobo Racing"
+  },
+  {
+    "id": "chocobos-dungeon-2",
+    "name": "Chocobo's Dungeon 2"
+  },
+  {
+    "id": "chronicles-of-the-sword",
+    "name": "Chronicles of the Sword"
+  },
+  {
+    "id": "chrono-cross",
+    "name": "Chrono Cross"
+  },
+  {
+    "id": "circuit-breakers",
+    "name": "Circuit Breakers"
+  },
+  {
+    "id": "civilization-ii",
+    "name": "Civilization II"
+  },
+  {
+    "id": "cleopatras-fortune",
+    "name": "Cleopatra's Fortune"
+  },
+  {
+    "id": "clock-tower",
+    "name": "Clock Tower"
+  },
+  {
+    "id": "clock-tower-ii-the-struggle-within",
+    "name": "Clock Tower II - The Struggle Within"
+  },
+  {
+    "id": "codename-tenka",
+    "name": "Codename - Tenka"
+  },
+  {
+    "id": "colin-mcrae-rally",
+    "name": "Colin McRae Rally"
+  },
+  {
+    "id": "colin-mcrae-rally-2-0",
+    "name": "Colin McRae Rally 2.0"
+  },
+  {
+    "id": "college-slam",
+    "name": "College Slam"
+  },
+  {
+    "id": "colony-wars",
+    "name": "Colony Wars"
+  },
+  {
+    "id": "colony-wars-red-sun",
+    "name": "Colony Wars - Red Sun"
+  },
+  {
+    "id": "colony-wars-vengeance",
+    "name": "Colony Wars - Vengeance"
+  },
+  {
+    "id": "command-and-conquer",
+    "name": "Command & Conquer"
+  },
+  {
+    "id": "command-and-conquer-red-alert",
+    "name": "Command & Conquer - Red Alert"
+  },
+  {
+    "id": "command-and-conquer-red-alert-retaliation",
+    "name": "Command & Conquer - Red Alert - Retaliation"
+  },
+  {
+    "id": "contender",
+    "name": "Contender"
+  },
+  {
+    "id": "contender-2",
+    "name": "Contender 2"
+  },
+  {
+    "id": "contra-legacy-of-war",
+    "name": "Contra - Legacy of War"
+  },
+  {
+    "id": "cool-boarders",
+    "name": "Cool Boarders"
+  },
+  {
+    "id": "cool-boarders-2",
+    "name": "Cool Boarders 2"
+  },
+  {
+    "id": "cool-boarders-2001",
+    "name": "Cool Boarders 2001"
+  },
+  {
+    "id": "cool-boarders-3",
+    "name": "Cool Boarders 3"
+  },
+  {
+    "id": "cool-boarders-4",
+    "name": "Cool Boarders 4"
+  },
+  {
+    "id": "cosmic-cookoff-language-arts",
+    "name": "Cosmic Cookoff - Language Arts"
+  },
+  {
+    "id": "cosmic-cookoff-mathematics",
+    "name": "Cosmic Cookoff - Mathematics"
+  },
+  {
+    "id": "countdown-vampires",
+    "name": "Countdown Vampires"
+  },
+  {
+    "id": "courier-crisis-the-saga-of-the-modern-fatalist",
+    "name": "Courier Crisis - The Saga of the Modern Fatalist"
+  },
+  {
+    "id": "covert-ops-nuclear-dawn",
+    "name": "Covert Ops - Nuclear Dawn"
+  },
+  {
+    "id": "crash-bandicoot",
+    "name": "Crash Bandicoot"
+  },
+  {
+    "id": "crash-bandicoot-2-cortex-strikes-back",
+    "name": "Crash Bandicoot 2 - Cortex Strikes Back"
+  },
+  {
+    "id": "crash-bandicoot-warped",
+    "name": "Crash Bandicoot - Warped"
+  },
+  {
+    "id": "crash-bash",
+    "name": "Crash Bash"
+  },
+  {
+    "id": "creative-camp",
+    "name": "Creative Camp"
+  },
+  {
+    "id": "creative-isle",
+    "name": "Creative Isle"
+  },
+  {
+    "id": "creative-journey",
+    "name": "Creative Journey"
+  },
+  {
+    "id": "creative-voyage",
+    "name": "Creative Voyage"
+  },
+  {
+    "id": "creatures",
+    "name": "Creatures"
+  },
+  {
+    "id": "creatures-raised-in-space",
+    "name": "Creatures - Raised in Space"
+  },
+  {
+    "id": "crime-killer",
+    "name": "Crime Killer"
+  },
+  {
+    "id": "critical-depth",
+    "name": "Critical Depth"
+  },
+  {
+    "id": "criticom",
+    "name": "Criticom"
+  },
+  {
+    "id": "croc-2",
+    "name": "Croc 2"
+  },
+  {
+    "id": "croc-legend-of-the-gobbos",
+    "name": "Croc - Legend of the Gobbos"
+  },
+  {
+    "id": "crossroad-crisis",
+    "name": "Crossroad Crisis"
+  },
+  {
+    "id": "crusader-no-remorse",
+    "name": "Crusader - No Remorse"
+  },
+  {
+    "id": "crusaders-of-might-and-magic",
+    "name": "Crusaders of Might and Magic"
+  },
+  {
+    "id": "crypt-killer",
+    "name": "Crypt Killer"
+  },
+  {
+    "id": "ctr-crash-team-racing",
+    "name": "CTR - Crash Team Racing"
+  },
+  {
+    "id": "cubix-robots-for-everyone-race-n-robots",
+    "name": "Cubix Robots for Everyone - Race 'n Robots"
+  },
+  {
+    "id": "cyberia",
+    "name": "Cyberia"
+  },
+  {
+    "id": "cybersled",
+    "name": "CyberSled"
+  },
+  {
+    "id": "cyberspeed",
+    "name": "CyberSpeed"
+  },
+  {
+    "id": "cybertiger",
+    "name": "CyberTiger"
+  },
+  {
+    "id": "d",
+    "name": "D"
+  },
+  {
+    "id": "dance-dance-revolution",
+    "name": "Dance Dance Revolution"
+  },
+  {
+    "id": "dance-dance-revolution-disney-mix",
+    "name": "Dance Dance Revolution - Disney Mix"
+  },
+  {
+    "id": "dance-dance-revolution-konamix",
+    "name": "Dance Dance Revolution Konamix"
+  },
+  {
+    "id": "danger-girl",
+    "name": "Danger Girl"
+  },
+  {
+    "id": "dare-devil-derby-3d",
+    "name": "Dare Devil Derby 3D"
+  },
+  {
+    "id": "darklight-conflict",
+    "name": "Darklight Conflict"
+  },
+  {
+    "id": "darkstalkers-3",
+    "name": "Darkstalkers 3"
+  },
+  {
+    "id": "darkstalkers-the-night-warriors",
+    "name": "Darkstalkers - The Night Warriors"
+  },
+  {
+    "id": "darkstone",
+    "name": "Darkstone"
+  },
+  {
+    "id": "dave-mirra-freestyle-bmx",
+    "name": "Dave Mirra Freestyle BMX"
+  },
+  {
+    "id": "dave-mirra-freestyle-bmx-maximum-remix",
+    "name": "Dave Mirra Freestyle BMX - Maximum Remix"
+  },
+  {
+    "id": "david-beckham-soccer",
+    "name": "David Beckham Soccer"
+  },
+  {
+    "id": "dbz-dead-ball-zone",
+    "name": "DBZ - Dead Ball Zone"
+  },
+  {
+    "id": "dead-in-the-water",
+    "name": "Dead in the Water"
+  },
+  {
+    "id": "dead-or-alive",
+    "name": "Dead or Alive"
+  },
+  {
+    "id": "deception-iii-dark-delusion",
+    "name": "Deception III - Dark Delusion"
+  },
+  {
+    "id": "defcon-5-peace-has-a-price",
+    "name": "Defcon 5 - Peace Has a Price..."
+  },
+  {
+    "id": "delta-force-urban-warfare",
+    "name": "Delta Force Urban Warfare"
+  },
+  {
+    "id": "demolition-racer",
+    "name": "Demolition Racer"
+  },
+  {
+    "id": "descent",
+    "name": "Descent"
+  },
+  {
+    "id": "descent-maximum",
+    "name": "Descent Maximum"
+  },
+  {
+    "id": "destrega",
+    "name": "Destrega"
+  },
+  {
+    "id": "destruction-derby",
+    "name": "Destruction Derby"
+  },
+  {
+    "id": "destruction-derby-2",
+    "name": "Destruction Derby 2"
+  },
+  {
+    "id": "destruction-derby-raw",
+    "name": "Destruction Derby Raw"
+  },
+  {
+    "id": "detective-barbie-the-mystery-cruise",
+    "name": "Detective Barbie - The Mystery Cruise"
+  },
+  {
+    "id": "devil-dice",
+    "name": "Devil Dice"
+  },
+  {
+    "id": "dexters-laboratory-mandarks-lab",
+    "name": "Dexter's Laboratory - Mandark's Lab"
+  },
+  {
+    "id": "diablo",
+    "name": "Diablo"
+  },
+  {
+    "id": "die-hard-trilogy",
+    "name": "Die Hard Trilogy"
+  },
+  {
+    "id": "die-hard-trilogy-2-viva-las-vegas",
+    "name": "Die Hard Trilogy 2 - Viva Las Vegas"
+  },
+  {
+    "id": "digimon-digital-card-battle",
+    "name": "Digimon - Digital Card Battle"
+  },
+  {
+    "id": "digimon-rumble-arena",
+    "name": "Digimon Rumble Arena"
+  },
+  {
+    "id": "digimon-world",
+    "name": "Digimon World"
+  },
+  {
+    "id": "digimon-world-2",
+    "name": "Digimon World 2"
+  },
+  {
+    "id": "digimon-world-3",
+    "name": "Digimon World 3"
+  },
+  {
+    "id": "dino-crisis",
+    "name": "Dino Crisis"
+  },
+  {
+    "id": "dino-crisis-2",
+    "name": "Dino Crisis 2"
+  },
+  {
+    "id": "dirt-jockey-heavy-equipment-operator",
+    "name": "Dirt Jockey - Heavy Equipment Operator"
+  },
+  {
+    "id": "discworld-ii-mortality-bytes",
+    "name": "Discworld II - Mortality Bytes!"
+  },
+  {
+    "id": "disney-pixar-a-bugs-life",
+    "name": "Disney-Pixar A Bug's Life"
+  },
+  {
+    "id": "disney-pixar-buzz-lightyear-of-star-command",
+    "name": "Disney-Pixar Buzz Lightyear of Star Command"
+  },
+  {
+    "id": "disney-pixar-monsters-inc-scream-team",
+    "name": "Disney-Pixar Monsters, Inc. - Scream Team"
+  },
+  {
+    "id": "disney-pixar-toy-story-2-buzz-lightyear-to-the-rescue",
+    "name": "Disney-Pixar Toy Story 2 - Buzz Lightyear to the Rescue!"
+  },
+  {
+    "id": "disney-pixar-toy-story-racer",
+    "name": "Disney-Pixar Toy Story Racer"
+  },
+  {
+    "id": "disney-presents-tiggers-honey-hunt",
+    "name": "Disney Presents Tigger's Honey Hunt"
+  },
+  {
+    "id": "disneys-101-dalmatians-ii-patchs-london-adventure",
+    "name": "Disney's 101 Dalmatians II - Patch's London Adventure"
+  },
+  {
+    "id": "disneys-102-dalmatians-puppies-to-the-rescue",
+    "name": "Disney's 102 Dalmatians - Puppies to the Rescue"
+  },
+  {
+    "id": "disneys-aladdin-in-nasiras-revenge",
+    "name": "Disney's Aladdin in Nasira's Revenge"
+  },
+  {
+    "id": "disneys-atlantis-the-lost-empire",
+    "name": "Disney's Atlantis - The Lost Empire"
+  },
+  {
+    "id": "disneys-dinosaur",
+    "name": "Disney's Dinosaur"
+  },
+  {
+    "id": "disneys-donald-duck-goin-quackers",
+    "name": "Disney's Donald Duck - Goin' Quackers"
+  },
+  {
+    "id": "disneys-goofys-fun-house",
+    "name": "Disney's Goofy's Fun House"
+  },
+  {
+    "id": "disneys-hercules-action-game",
+    "name": "Disney's Hercules Action Game"
+  },
+  {
+    "id": "disneys-lilo-and-stitch",
+    "name": "Disney's Lilo & Stitch"
+  },
+  {
+    "id": "disneys-poohs-party-game-in-search-of-the-treasure",
+    "name": "Disney's Pooh's Party Game - In Search of the Treasure"
+  },
+  {
+    "id": "disneys-story-studio-mulan",
+    "name": "Disney's Story Studio - Mulan"
+  },
+  {
+    "id": "disneys-tarzan",
+    "name": "Disney's Tarzan"
+  },
+  {
+    "id": "disneys-the-emperors-new-groove",
+    "name": "Disney's The Emperor's New Groove"
+  },
+  {
+    "id": "disneys-the-lion-king-simbas-mighty-adventure",
+    "name": "Disney's The Lion King - Simba's Mighty Adventure"
+  },
+  {
+    "id": "disneys-the-little-mermaid-ii",
+    "name": "Disney's The Little Mermaid II"
+  },
+  {
+    "id": "disneys-treasure-planet",
+    "name": "Disney's Treasure Planet"
+  },
+  {
+    "id": "disneys-winnie-the-pooh-kindergarten",
+    "name": "Disney's Winnie the Pooh - Kindergarten"
+  },
+  {
+    "id": "disneys-winnie-the-pooh-preschool",
+    "name": "Disney's Winnie the Pooh - Preschool"
+  },
+  {
+    "id": "disruptor",
+    "name": "Disruptor"
+  },
+  {
+    "id": "doom",
+    "name": "Doom"
+  },
+  {
+    "id": "dracula-the-last-sanctuary",
+    "name": "Dracula - The Last Sanctuary"
+  },
+  {
+    "id": "dracula-the-resurrection",
+    "name": "Dracula - The Resurrection"
+  },
+  {
+    "id": "dragon-ball-gt-final-bout",
+    "name": "Dragon Ball GT - Final Bout"
+  },
+  {
+    "id": "dragon-ball-z-ultimate-battle-22",
+    "name": "Dragon Ball Z - Ultimate Battle 22"
+  },
+  {
+    "id": "dragon-seeds",
+    "name": "Dragon Seeds"
+  },
+  {
+    "id": "dragon-tales-dragonseek",
+    "name": "Dragon Tales - Dragonseek"
+  },
+  {
+    "id": "dragon-valor",
+    "name": "Dragon Valor"
+  },
+  {
+    "id": "dragon-warrior-vii",
+    "name": "Dragon Warrior VII"
+  },
+  {
+    "id": "dragonheart-fire-and-steel",
+    "name": "DragonHeart - Fire & Steel"
+  },
+  {
+    "id": "driver-2",
+    "name": "Driver 2"
+  },
+  {
+    "id": "driver-you-are-the-wheelman",
+    "name": "Driver - You Are the Wheelman"
+  },
+  {
+    "id": "ducati-world-racing-challenge",
+    "name": "Ducati World - Racing Challenge"
+  },
+  {
+    "id": "duke-nukem-land-of-the-babes",
+    "name": "Duke Nukem - Land of the Babes"
+  },
+  {
+    "id": "duke-nukem-time-to-kill",
+    "name": "Duke Nukem - Time to Kill"
+  },
+  {
+    "id": "duke-nukem-total-meltdown",
+    "name": "Duke Nukem - Total Meltdown"
+  },
+  {
+    "id": "dune-2000",
+    "name": "Dune 2000"
+  },
+  {
+    "id": "dynasty-warriors",
+    "name": "Dynasty Warriors"
+  },
+  {
+    "id": "e-t-the-extra-terrestrial-interplanetary-mission",
+    "name": "E.T. the Extra-Terrestrial - Interplanetary Mission"
+  },
+  {
+    "id": "ea-sports-superbike-2000",
+    "name": "EA Sports Superbike 2000"
+  },
+  {
+    "id": "ea-sports-supercross",
+    "name": "EA Sports Supercross"
+  },
+  {
+    "id": "ea-sports-supercross-2000",
+    "name": "EA Sports Supercross 2000"
+  },
+  {
+    "id": "eagle-one-harrier-attack",
+    "name": "Eagle One - Harrier Attack"
+  },
+  {
+    "id": "easter-bunnys-big-day",
+    "name": "Easter Bunny's Big Day"
+  },
+  {
+    "id": "echo-night",
+    "name": "Echo Night"
+  },
+  {
+    "id": "ecw-anarchy-rulz",
+    "name": "ECW Anarchy Rulz"
+  },
+  {
+    "id": "ecw-hardcore-revolution",
+    "name": "ECW Hardcore Revolution"
+  },
+  {
+    "id": "eggs-of-steel-charlies-eggcellent-adventure",
+    "name": "Eggs of Steel - Charlie's Eggcellent Adventure",
+    "known": [
+      {
+        "problem": "no-picture"
+      }
+    ]
+  },
+  {
+    "id": "ehrgeiz-god-bless-the-ring",
+    "name": "Ehrgeiz - God Bless the Ring"
+  },
+  {
+    "id": "einhaender",
+    "name": "Einhaender"
+  },
+  {
+    "id": "elemental-gearbolt",
+    "name": "Elemental Gearbolt"
+  },
+  {
+    "id": "eliminator",
+    "name": "Eliminator"
+  },
+  {
+    "id": "epidemic",
+    "name": "Epidemic"
+  },
+  {
+    "id": "equestrian-showcase",
+    "name": "Equestrian Showcase"
+  },
+  {
+    "id": "espn-extreme-games",
+    "name": "ESPN Extreme Games"
+  },
+  {
+    "id": "espn-mls-gamenight",
+    "name": "ESPN MLS Gamenight"
+  },
+  {
+    "id": "eternal-eyes",
+    "name": "Eternal Eyes"
+  },
+  {
+    "id": "every-child-can-succeed-1",
+    "name": "Every Child Can Succeed 1",
+    "pictures": false
+  },
+  {
+    "id": "every-child-can-succeed-2",
+    "name": "Every Child Can Succeed 2",
+    "pictures": false
+  },
+  {
+    "id": "every-child-can-succeed-3",
+    "name": "Every Child Can Succeed 3",
+    "pictures": false
+  },
+  {
+    "id": "every-child-can-succeed-4",
+    "name": "Every Child Can Succeed 4"
+  },
+  {
+    "id": "every-child-can-succeed-5",
+    "name": "Every Child Can Succeed 5"
+  },
+  {
+    "id": "every-child-can-succeed-6",
+    "name": "Every Child Can Succeed 6"
+  },
+  {
+    "id": "every-child-can-succeed-7",
+    "name": "Every Child Can Succeed 7",
+    "pictures": false
+  },
+  {
+    "id": "evil-dead-hail-to-the-king",
+    "name": "Evil Dead - Hail to the King"
+  },
+  {
+    "id": "evil-zone",
+    "name": "Evil Zone"
+  },
+  {
+    "id": "excalibur-2555-a-d",
+    "name": "Excalibur 2555 A.D."
+  },
+  {
+    "id": "expendable",
+    "name": "Expendable"
+  },
+  {
+    "id": "extreme-go-kart-racing",
+    "name": "Extreme Go-Kart Racing"
+  },
+  {
+    "id": "extreme-pinball",
+    "name": "Extreme Pinball"
+  },
+  {
+    "id": "f1-2000",
+    "name": "F1 2000"
+  },
+  {
+    "id": "f1-championship-season-2000",
+    "name": "F1 Championship Season 2000"
+  },
+  {
+    "id": "f1-racing-championship",
+    "name": "F1 Racing Championship"
+  },
+  {
+    "id": "f1-world-grand-prix",
+    "name": "F1 World Grand Prix"
+  },
+  {
+    "id": "f1-world-grand-prix-1999-season",
+    "name": "F1 World Grand Prix - 1999 Season"
+  },
+  {
+    "id": "fade-to-black",
+    "name": "Fade to Black"
+  },
+  {
+    "id": "faire-games-language-arts",
+    "name": "Faire Games - Language Arts"
+  },
+  {
+    "id": "faire-games-mathematics",
+    "name": "Faire Games - Mathematics"
+  },
+  {
+    "id": "family-card-games-fun-pack",
+    "name": "Family Card Games Fun Pack"
+  },
+  {
+    "id": "family-connection-a-guide-to-lightspan",
+    "name": "Family Connection - A Guide to Lightspan",
+    "pictures": false
+  },
+  {
+    "id": "family-feud",
+    "name": "Family Feud"
+  },
+  {
+    "id": "family-game-pack",
+    "name": "Family Game Pack"
+  },
+  {
+    "id": "fantastic-four",
+    "name": "Fantastic Four"
+  },
+  {
+    "id": "fatal-fury-wild-ambition",
+    "name": "Fatal Fury - Wild Ambition"
+  },
+  {
+    "id": "fear-effect",
+    "name": "Fear Effect",
+    "known": [
+      {
+        "problem": "no-picture",
+        "release": "usa-disc-1-0ed7a4e5"
+      }
+    ]
+  },
+  {
+    "id": "fear-effect-2-retro-helix",
+    "name": "Fear Effect 2 - Retro Helix",
+    "known": [
+      {
+        "problem": "no-picture",
+        "release": "usa-disc-1-fc075f20"
+      },
+      {
+        "problem": "no-picture",
+        "release": "usa-disc-1-rev-1-706ab0de"
+      }
+    ]
+  },
+  {
+    "id": "felony-11-79",
+    "name": "Felony 11-79"
+  },
+  {
+    "id": "fighter-maker",
+    "name": "Fighter Maker"
+  },
+  {
+    "id": "fighting-force",
+    "name": "Fighting Force"
+  },
+  {
+    "id": "fighting-force-2",
+    "name": "Fighting Force 2"
+  },
+  {
+    "id": "final-doom",
+    "name": "Final Doom"
+  },
+  {
+    "id": "final-fantasy-anthology-final-fantasy-v",
+    "name": "Final Fantasy Anthology - Final Fantasy V"
+  },
+  {
+    "id": "final-fantasy-anthology-final-fantasy-vi",
+    "name": "Final Fantasy Anthology - Final Fantasy VI"
+  },
+  {
+    "id": "final-fantasy-chronicles-chrono-trigger",
+    "name": "Final Fantasy Chronicles - Chrono Trigger"
+  },
+  {
+    "id": "final-fantasy-chronicles-final-fantasy-iv",
+    "name": "Final Fantasy Chronicles - Final Fantasy IV"
+  },
+  {
+    "id": "final-fantasy-ix",
+    "name": "Final Fantasy IX"
+  },
+  {
+    "id": "final-fantasy-origins",
+    "name": "Final Fantasy Origins"
+  },
+  {
+    "id": "final-fantasy-tactics",
+    "name": "Final Fantasy Tactics"
+  },
+  {
+    "id": "final-fantasy-vii",
+    "name": "Final Fantasy VII"
+  },
+  {
+    "id": "final-fantasy-viii",
+    "name": "Final Fantasy VIII"
+  },
+  {
+    "id": "fishermans-bait-2-big-ol-bass",
+    "name": "Fisherman's Bait 2 - Big Ol' Bass"
+  },
+  {
+    "id": "fishermans-bait-a-bass-challenge",
+    "name": "Fisherman's Bait - A Bass Challenge"
+  },
+  {
+    "id": "floating-runner-quest-for-the-7-crystals",
+    "name": "Floating Runner - Quest for the 7 Crystals"
+  },
+  {
+    "id": "ford-racing",
+    "name": "Ford Racing"
+  },
+  {
+    "id": "ford-truck-mania",
+    "name": "Ford Truck Mania"
+  },
+  {
+    "id": "formula-1",
+    "name": "Formula 1",
+    "known": [
+      {
+        "problem": "no-picture"
+      }
+    ]
+  },
+  {
+    "id": "formula-1-98",
+    "name": "Formula 1 98"
+  },
+  {
+    "id": "formula-1-championship-edition",
+    "name": "Formula 1 Championship Edition",
+    "known": [
+      {
+        "problem": "no-picture"
+      }
+    ]
+  },
+  {
+    "id": "formula-one-2000",
+    "name": "Formula One 2000"
+  },
+  {
+    "id": "formula-one-99",
+    "name": "Formula One 99"
+  },
+  {
+    "id": "forsaken",
+    "name": "Forsaken"
+  },
+  {
+    "id": "fox-hunt",
+    "name": "Fox Hunt"
+  },
+  {
+    "id": "fox-sports-golf-99",
+    "name": "Fox Sports Golf '99"
+  },
+  {
+    "id": "fox-sports-soccer-99",
+    "name": "Fox Sports Soccer '99"
+  },
+  {
+    "id": "foxkids-com-micro-maniacs-racing",
+    "name": "FoxKids.com - Micro Maniacs Racing"
+  },
+  {
+    "id": "frank-thomas-big-hurt-baseball",
+    "name": "Frank Thomas Big Hurt Baseball"
+  },
+  {
+    "id": "freestyle-boardin-99",
+    "name": "Freestyle Boardin' '99"
+  },
+  {
+    "id": "freestyle-motocross-mcgrath-vs-pastrana",
+    "name": "Freestyle Motocross - McGrath vs. Pastrana"
+  },
+  {
+    "id": "frogger",
+    "name": "Frogger"
+  },
+  {
+    "id": "frogger-2-swampys-revenge",
+    "name": "Frogger 2 - Swampy's Revenge"
+  },
+  {
+    "id": "front-mission-3",
+    "name": "Front Mission 3"
+  },
+  {
+    "id": "future-cop-l-a-p-d",
+    "name": "Future Cop - L.A.P.D."
+  },
+  {
+    "id": "g-darius",
+    "name": "G. Darius"
+  },
+  {
+    "id": "g-darius-devil-dice-brunswick-circuit-pro-bowling",
+    "name": "G. Darius + Devil Dice + Brunswick Circuit Pro Bowling"
+  },
+  {
+    "id": "g-police",
+    "name": "G-Police"
+  },
+  {
+    "id": "g-police-weapons-of-justice",
+    "name": "G-Police - Weapons of Justice"
+  },
+  {
+    "id": "galaga-destination-earth",
+    "name": "Galaga - Destination Earth"
+  },
+  {
+    "id": "galerians",
+    "name": "Galerians"
+  },
+  {
+    "id": "gallop-racer",
+    "name": "Gallop Racer"
+  },
+  {
+    "id": "gauntlet-legends",
+    "name": "Gauntlet Legends"
+  },
+  {
+    "id": "gekido-urban-fighters",
+    "name": "Gekido - Urban Fighters"
+  },
+  {
+    "id": "gekioh-shooting-king",
+    "name": "Gekioh - Shooting King"
+  },
+  {
+    "id": "geom-cube",
+    "name": "Geom Cube"
+  },
+  {
+    "id": "gex",
+    "name": "Gex"
+  },
+  {
+    "id": "gex-3-deep-cover-gecko",
+    "name": "Gex 3 - Deep Cover Gecko"
+  },
+  {
+    "id": "gex-enter-the-gecko",
+    "name": "Gex - Enter the Gecko"
+  },
+  {
+    "id": "ghost-in-the-shell",
+    "name": "Ghost in the Shell",
+    "known": [
+      {
+        "problem": "no-picture"
+      }
+    ]
+  },
+  {
+    "id": "glover",
+    "name": "Glover"
+  },
+  {
+    "id": "goal-storm",
+    "name": "Goal Storm"
+  },
+  {
+    "id": "goal-storm-97",
+    "name": "Goal Storm '97"
+  },
+  {
+    "id": "gold-and-glory-the-road-to-el-dorado",
+    "name": "Gold and Glory - The Road to El Dorado"
+  },
+  {
+    "id": "golden-nugget",
+    "name": "Golden Nugget",
+    "known": [
+      {
+        "problem": "no-picture",
+        "release": "usa-disc-2-08ede3a1"
+      }
+    ]
+  },
+  {
+    "id": "gran-turismo",
+    "name": "Gran Turismo"
+  },
+  {
+    "id": "gran-turismo-2",
+    "name": "Gran Turismo 2"
+  },
+  {
+    "id": "grand-slam",
+    "name": "Grand Slam"
+  },
+  {
+    "id": "grand-theft-auto",
+    "name": "Grand Theft Auto"
+  },
+  {
+    "id": "grand-theft-auto-2",
+    "name": "Grand Theft Auto 2"
+  },
+  {
+    "id": "grand-theft-auto-mission-pack-1-london-1969",
+    "name": "Grand Theft Auto - Mission Pack 1 - London 1969"
+  },
+  {
+    "id": "grandia",
+    "name": "Grandia"
+  },
+  {
+    "id": "grid-runner",
+    "name": "Grid Runner"
+  },
+  {
+    "id": "grind-session",
+    "name": "Grind Session"
+  },
+  {
+    "id": "grudge-warriors",
+    "name": "Grudge Warriors"
+  },
+  {
+    "id": "guardians-crusade",
+    "name": "Guardian's Crusade"
+  },
+  {
+    "id": "gubble",
+    "name": "Gubble"
+  },
+  {
+    "id": "guilty-gear",
+    "name": "Guilty Gear"
+  },
+  {
+    "id": "gundam-battle-assault",
+    "name": "Gundam Battle Assault"
+  },
+  {
+    "id": "gundam-battle-assault-2",
+    "name": "Gundam Battle Assault 2",
+    "known": [
+      {
+        "problem": "no-picture"
+      }
+    ]
+  },
+  {
+    "id": "gunfighter-the-legend-of-jesse-james",
+    "name": "Gunfighter - The Legend of Jesse James"
+  },
+  {
+    "id": "gunship",
+    "name": "Gunship"
+  },
+  {
+    "id": "hardball-5",
+    "name": "HardBall 5"
+  },
+  {
+    "id": "hardball-99",
+    "name": "HardBall '99"
+  },
+  {
+    "id": "harry-potter-and-the-chamber-of-secrets",
+    "name": "Harry Potter and the Chamber of Secrets"
+  },
+  {
+    "id": "harry-potter-and-the-sorcerers-stone",
+    "name": "Harry Potter and the Sorcerer's Stone"
+  },
+  {
+    "id": "harvest-moon-back-to-nature",
+    "name": "Harvest Moon - Back to Nature"
+  },
+  {
+    "id": "hbo-boxing",
+    "name": "HBO Boxing"
+  },
+  {
+    "id": "head-to-toe-1",
+    "name": "Head to Toe 1"
+  },
+  {
+    "id": "head-to-toe-2",
+    "name": "Head to Toe 2"
+  },
+  {
+    "id": "head-to-toe-3",
+    "name": "Head to Toe 3"
+  },
+  {
+    "id": "head-to-toe-4",
+    "name": "Head to Toe 4"
+  },
+  {
+    "id": "heart-of-darkness",
+    "name": "Heart of Darkness"
+  },
+  {
+    "id": "hellboy-asylum-seeker",
+    "name": "Hellboy - Asylum Seeker"
+  },
+  {
+    "id": "hello-kitty-cube-frenzy",
+    "name": "Hello Kitty - Cube Frenzy",
+    "known": [
+      {
+        "problem": "no-picture"
+      }
+    ]
+  },
+  {
+    "id": "hercs-adventures",
+    "name": "Herc's Adventures"
+  },
+  {
+    "id": "hexen",
+    "name": "Hexen"
+  },
+  {
+    "id": "hi-octane-the-track-fights-back",
+    "name": "Hi-Octane - The Track Fights Back!"
+  },
+  {
+    "id": "high-heat-baseball-2000",
+    "name": "High Heat Baseball 2000"
+  },
+  {
+    "id": "high-heat-major-league-baseball-2002",
+    "name": "High Heat Major League Baseball 2002"
+  },
+  {
+    "id": "hogs-of-war",
+    "name": "Hogs of War"
+  },
+  {
+    "id": "hooters-road-trip",
+    "name": "Hooters - Road Trip"
+  },
+  {
+    "id": "hoshigami-ruining-blue-earth",
+    "name": "Hoshigami - Ruining Blue Earth"
+  },
+  {
+    "id": "hot-shots-golf",
+    "name": "Hot Shots Golf"
+  },
+  {
+    "id": "hot-shots-golf-2",
+    "name": "Hot Shots Golf 2"
+  },
+  {
+    "id": "hot-wheels-extreme-racing",
+    "name": "Hot Wheels - Extreme Racing"
+  },
+  {
+    "id": "hot-wheels-turbo-racing",
+    "name": "Hot Wheels - Turbo Racing"
+  },
+  {
+    "id": "hugo-the-evil-mirror",
+    "name": "Hugo - The Evil Mirror"
+  },
+  {
+    "id": "hydro-thunder",
+    "name": "Hydro Thunder"
+  },
+  {
+    "id": "i-q-intelligent-qube",
+    "name": "I.Q - Intelligent Qube"
+  },
+  {
+    "id": "ian-livingstones-deathtrap-dungeon",
+    "name": "Ian Livingstone's Deathtrap Dungeon"
+  },
+  {
+    "id": "ihra-drag-racing",
+    "name": "IHRA Drag Racing"
+  },
+  {
+    "id": "impact-racing",
+    "name": "Impact Racing"
+  },
+  {
+    "id": "in-cold-blood",
+    "name": "In Cold Blood"
+  },
+  {
+    "id": "in-the-hunt",
+    "name": "In the Hunt"
+  },
+  {
+    "id": "incredible-crisis",
+    "name": "Incredible Crisis"
+  },
+  {
+    "id": "independence-day",
+    "name": "Independence Day"
+  },
+  {
+    "id": "inspector-gadget-gadgets-crazy-maze",
+    "name": "Inspector Gadget - Gadget's Crazy Maze"
+  },
+  {
+    "id": "intellivision-classic-games",
+    "name": "Intellivision Classic Games"
+  },
+  {
+    "id": "international-superstar-soccer-pro-98",
+    "name": "International Superstar Soccer Pro '98"
+  },
+  {
+    "id": "international-track-and-field",
+    "name": "International Track & Field"
+  },
+  {
+    "id": "international-track-and-field-2000",
+    "name": "International Track & Field 2000"
+  },
+  {
+    "id": "interplay-sports-baseball-2000",
+    "name": "Interplay Sports Baseball 2000"
+  },
+  {
+    "id": "inuyasha-a-feudal-fairy-tale",
+    "name": "Inuyasha - A Feudal Fairy Tale"
+  },
+  {
+    "id": "invasion-from-beyond",
+    "name": "Invasion from Beyond"
+  },
+  {
+    "id": "iron-man-and-x-o-manowar-in-heavy-metal",
+    "name": "Iron Man & X-O Manowar in Heavy Metal"
+  },
+  {
+    "id": "iron-soldier-3",
+    "name": "Iron Soldier 3"
+  },
+  {
+    "id": "irritating-stick",
+    "name": "Irritating Stick"
+  },
+  {
+    "id": "iss-pro-evolution",
+    "name": "ISS Pro Evolution"
+  },
+  {
+    "id": "jackie-chan-stuntmaster",
+    "name": "Jackie Chan Stuntmaster"
+  },
+  {
+    "id": "jade-cocoon-story-of-the-tamamayu",
+    "name": "Jade Cocoon - Story of the Tamamayu"
+  },
+  {
+    "id": "jarrett-and-labonte-stock-car-racing",
+    "name": "Jarrett & Labonte Stock Car Racing"
+  },
+  {
+    "id": "jeopardy",
+    "name": "Jeopardy!"
+  },
+  {
+    "id": "jeopardy-2nd-edition",
+    "name": "Jeopardy! 2nd Edition"
+  },
+  {
+    "id": "jeremy-mcgrath-supercross-2000",
+    "name": "Jeremy McGrath Supercross 2000"
+  },
+  {
+    "id": "jeremy-mcgrath-supercross-98",
+    "name": "Jeremy McGrath Supercross 98"
+  },
+  {
+    "id": "jersey-devil",
+    "name": "Jersey Devil",
+    "known": [
+      {
+        "problem": "no-picture"
+      }
+    ]
+  },
+  {
+    "id": "jet-moto",
+    "name": "Jet Moto"
+  },
+  {
+    "id": "jet-moto-2",
+    "name": "Jet Moto 2"
+  },
+  {
+    "id": "jet-moto-2-championship-edition",
+    "name": "Jet Moto 2 - Championship Edition"
+  },
+  {
+    "id": "jet-moto-3",
+    "name": "Jet Moto 3"
+  },
+  {
+    "id": "jigsaw-madness",
+    "name": "Jigsaw Madness"
+  },
+  {
+    "id": "jim-hensons-bear-in-the-big-blue-house",
+    "name": "Jim Henson's Bear in the Big Blue House"
+  },
+  {
+    "id": "jimmy-johnsons-vr-football-98",
+    "name": "Jimmy Johnson's VR Football '98"
+  },
+  {
+    "id": "jimmy-whites-2-cueball",
+    "name": "Jimmy White's 2 - Cueball"
+  },
+  {
+    "id": "johnny-bazookatone",
+    "name": "Johnny Bazookatone"
+  },
+  {
+    "id": "jojos-bizarre-adventure",
+    "name": "JoJo's Bizarre Adventure"
+  },
+  {
+    "id": "judge-dredd",
+    "name": "Judge Dredd"
+  },
+  {
+    "id": "juggernaut",
+    "name": "Juggernaut"
+  },
+  {
+    "id": "jumping-flash",
+    "name": "Jumping Flash!"
+  },
+  {
+    "id": "jumping-flash-2",
+    "name": "Jumping Flash! 2"
+  },
+  {
+    "id": "jumpstart-wildlife-safari-field-trip",
+    "name": "JumpStart Wildlife Safari - Field Trip"
+  },
+  {
+    "id": "jupiter-strike",
+    "name": "Jupiter Strike"
+  },
+  {
+    "id": "k-1-grand-prix",
+    "name": "K-1 Grand Prix"
+  },
+  {
+    "id": "k-1-revenge",
+    "name": "K-1 Revenge"
+  },
+  {
+    "id": "k-1-the-arena-fighters",
+    "name": "K-1 The Arena Fighters"
+  },
+  {
+    "id": "k9-5-1-live-in-airedale",
+    "name": "K9.5 1 - Live in Airedale"
+  },
+  {
+    "id": "k9-5-2-we-are-the-dogs",
+    "name": "K9.5 2 - We Are the Dogs!"
+  },
+  {
+    "id": "k9-5-3-webtunes",
+    "name": "K9.5 3 - WebTunes"
+  },
+  {
+    "id": "k9-5-4-the-tail-wag-tour",
+    "name": "K9.5 4 - The Tail-Wag Tour"
+  },
+  {
+    "id": "k9-5-5-the-howlywood-premiere",
+    "name": "K9.5 5 - The Howlywood Premiere"
+  },
+  {
+    "id": "kagero-deception-ii",
+    "name": "Kagero - Deception II"
+  },
+  {
+    "id": "kartia-the-word-of-fate",
+    "name": "Kartia - The Word of Fate"
+  },
+  {
+    "id": "kazmania-1-trail-of-gems",
+    "name": "KazMania 1 - Trail of Gems"
+  },
+  {
+    "id": "kazmania-2-chaos-in-kazmania",
+    "name": "KazMania 2 - Chaos in KazMania"
+  },
+  {
+    "id": "kensei-sacred-fist",
+    "name": "Kensei - Sacred Fist"
+  },
+  {
+    "id": "kickboxing",
+    "name": "Kickboxing"
+  },
+  {
+    "id": "kileak-the-dna-imperative",
+    "name": "Kileak - The DNA Imperative"
+  },
+  {
+    "id": "killer-loop",
+    "name": "Killer Loop"
+  },
+  {
+    "id": "killing-zone",
+    "name": "Killing Zone"
+  },
+  {
+    "id": "kings-field",
+    "name": "King's Field"
+  },
+  {
+    "id": "kings-field-ii",
+    "name": "King's Field II"
+  },
+  {
+    "id": "kingsleys-adventure",
+    "name": "Kingsley's Adventure"
+  },
+  {
+    "id": "kiss-pinball",
+    "name": "KISS Pinball"
+  },
+  {
+    "id": "klonoa-door-to-phantomile",
+    "name": "Klonoa - Door to Phantomile"
+  },
+  {
+    "id": "knockout-kings",
+    "name": "Knockout Kings"
+  },
+  {
+    "id": "knockout-kings-2000",
+    "name": "Knockout Kings 2000"
+  },
+  {
+    "id": "knockout-kings-2001",
+    "name": "Knockout Kings 2001"
+  },
+  {
+    "id": "konami-arcade-classics",
+    "name": "Konami Arcade Classics"
+  },
+  {
+    "id": "koudelka",
+    "name": "Koudelka",
+    "known": [
+      {
+        "problem": "no-picture"
+      }
+    ]
+  },
+  {
+    "id": "krazy-ivan",
+    "name": "Krazy Ivan"
+  },
+  {
+    "id": "kurt-warners-arena-football-unleashed",
+    "name": "Kurt Warner's Arena Football Unleashed"
+  },
+  {
+    "id": "largo-winch-commando-sar",
+    "name": "Largo Winch - Commando SAR"
+  },
+  {
+    "id": "legacy-of-kain-soul-reaver",
+    "name": "Legacy of Kain - Soul Reaver"
+  },
+  {
+    "id": "legend-of-legaia",
+    "name": "Legend of Legaia"
+  },
+  {
+    "id": "legend-of-mana",
+    "name": "Legend of Mana"
+  },
+  {
+    "id": "lego-island-2-the-bricksters-revenge",
+    "name": "LEGO Island 2 - The Brickster's Revenge"
+  },
+  {
+    "id": "lego-racers",
+    "name": "LEGO Racers"
+  },
+  {
+    "id": "lego-rock-raiders",
+    "name": "LEGO Rock Raiders"
+  },
+  {
+    "id": "lemmings-and-oh-no-more-lemmings",
+    "name": "Lemmings & Oh No! More Lemmings"
+  },
+  {
+    "id": "lethal-enforcers-i-and-ii",
+    "name": "Lethal Enforcers I & II"
+  },
+  {
+    "id": "liquid-books-adventure-1-letys-favorite-stories",
+    "name": "Liquid Books Adventure 1 - Lety's Favorite Stories"
+  },
+  {
+    "id": "liquid-books-adventure-2-amritas-trees-and-cerdito-and-the-coyot",
+    "name": "Liquid Books Adventure 2 - Amrita's Trees & Cerdito and the Coyote"
+  },
+  {
+    "id": "liquid-books-adventure-3-far-fetched-frontier-tales",
+    "name": "Liquid Books Adventure 3 - Far-Fetched Frontier Tales"
+  },
+  {
+    "id": "liquid-books-adventure-4-the-adventures-of-adelita-and-bo",
+    "name": "Liquid Books Adventure 4 - The Adventures of Adelita and Bo"
+  },
+  {
+    "id": "liquid-books-adventure-5-pop-out-prose",
+    "name": "Liquid Books Adventure 5 - Pop-Out Prose"
+  },
+  {
+    "id": "liquid-books-adventure-6-the-wandering-path",
+    "name": "Liquid Books Adventure 6 - The Wandering Path"
+  },
+  {
+    "id": "loaded",
+    "name": "Loaded"
+  },
+  {
+    "id": "lode-runner",
+    "name": "Lode Runner"
+  },
+  {
+    "id": "looney-tunes-racing",
+    "name": "Looney Tunes Racing"
+  },
+  {
+    "id": "looney-tunes-sheep-raider",
+    "name": "Looney Tunes - Sheep Raider"
+  },
+  {
+    "id": "lucky-luke",
+    "name": "Lucky Luke"
+  },
+  {
+    "id": "lunar-2-eternal-blue-complete",
+    "name": "Lunar 2 - Eternal Blue Complete"
+  },
+  {
+    "id": "lunar-silver-star-story-complete",
+    "name": "Lunar - Silver Star Story Complete"
+  },
+  {
+    "id": "machine-head",
+    "name": "Machine Head"
+  },
+  {
+    "id": "machine-hunter",
+    "name": "Machine Hunter"
+  },
+  {
+    "id": "magic-carpet",
+    "name": "Magic Carpet"
+  },
+  {
+    "id": "magic-the-gathering-battlemage",
+    "name": "Magic - The Gathering - BattleMage"
+  },
+  {
+    "id": "mandms-shell-shocked",
+    "name": "M&M's - Shell Shocked"
+  },
+  {
+    "id": "marble-master",
+    "name": "Marble Master"
+  },
+  {
+    "id": "march-madness-98",
+    "name": "March Madness '98"
+  },
+  {
+    "id": "mars-moose-adventure-walkabout-1-the-natural-history-museum",
+    "name": "Mars Moose Adventure - WalkAbout 1 - The Natural History Museum"
+  },
+  {
+    "id": "mars-moose-adventure-walkabout-2-the-shakespeare-festival",
+    "name": "Mars Moose Adventure - WalkAbout 2 - The Shakespeare Festival"
+  },
+  {
+    "id": "mars-moose-adventure-walkabout-3-world-sports-day",
+    "name": "Mars Moose Adventure - WalkAbout 3 - World Sports Day"
+  },
+  {
+    "id": "mars-moose-cosmic-quest-1-city-sights",
+    "name": "Mars Moose Cosmic Quest 1 - City Sights"
+  },
+  {
+    "id": "mars-moose-cosmic-quest-2-fairy-tale-island",
+    "name": "Mars Moose Cosmic Quest 2 - Fairy Tale Island"
+  },
+  {
+    "id": "mars-moose-cosmic-quest-3-race-through-france",
+    "name": "Mars Moose Cosmic Quest 3 - Race Through France"
+  },
+  {
+    "id": "mars-moose-stay-and-play-1-in-the-clubhouse",
+    "name": "Mars Moose Stay and Play 1 - In the Clubhouse"
+  },
+  {
+    "id": "mars-moose-stay-and-play-2-in-mars-bedroom",
+    "name": "Mars Moose Stay and Play 2 - In Mars' Bedroom"
+  },
+  {
+    "id": "mars-moose-stay-and-play-3-in-lonnies-classroom",
+    "name": "Mars Moose Stay and Play 3 - In Lonnie's Classroom"
+  },
+  {
+    "id": "martian-gothic-unification",
+    "name": "Martian Gothic - Unification"
+  },
+  {
+    "id": "marvel-super-heroes",
+    "name": "Marvel Super Heroes"
+  },
+  {
+    "id": "marvel-super-heroes-vs-street-fighter",
+    "name": "Marvel Super Heroes vs. Street Fighter"
+  },
+  {
+    "id": "marvel-vs-capcom-clash-of-super-heroes",
+    "name": "Marvel vs. Capcom - Clash of Super Heroes"
+  },
+  {
+    "id": "mary-kate-and-ashley-crush-course",
+    "name": "Mary-Kate and Ashley - Crush Course"
+  },
+  {
+    "id": "mary-kate-and-ashley-magical-mystery-mall",
+    "name": "Mary-Kate and Ashley - Magical Mystery Mall"
+  },
+  {
+    "id": "mary-kate-and-ashley-winners-circle",
+    "name": "Mary-Kate and Ashley - Winners Circle"
+  },
+  {
+    "id": "mass-destruction",
+    "name": "Mass Destruction"
+  },
+  {
+    "id": "master-of-monsters-disciples-of-gaia",
+    "name": "Master of Monsters - Disciples of Gaia"
+  },
+  {
+    "id": "mat-hoffmans-pro-bmx",
+    "name": "Mat Hoffman's Pro BMX"
+  },
+  {
+    "id": "math-gallery-collection-1",
+    "name": "Math Gallery - Collection 1"
+  },
+  {
+    "id": "math-gallery-collection-2",
+    "name": "Math Gallery - Collection 2"
+  },
+  {
+    "id": "math-on-the-move-1-addition-subtraction-advanced",
+    "name": "Math on the Move! 1 - Addition-Subtraction Advanced"
+  },
+  {
+    "id": "math-on-the-move-1-addition-subtraction-intermediate",
+    "name": "Math on the Move! 1 - Addition-Subtraction Intermediate"
+  },
+  {
+    "id": "math-on-the-move-2-multiplication-division-advanced",
+    "name": "Math on the Move! 2 - Multiplication-Division Advanced",
+    "pictures": false
+  },
+  {
+    "id": "math-on-the-move-2-multiplication-division-intermediate",
+    "name": "Math on the Move! 2 - Multiplication-Division Intermediate"
+  },
+  {
+    "id": "maximum-force",
+    "name": "Maximum Force"
+  },
+  {
+    "id": "mdk",
+    "name": "MDK"
+  },
+  {
+    "id": "mechwarrior-2-31st-century-combat-arcade-combat-edition",
+    "name": "MechWarrior 2 - 31st Century Combat - Arcade Combat Edition"
+  },
+  {
+    "id": "medal-of-honor",
+    "name": "Medal of Honor"
+  },
+  {
+    "id": "medal-of-honor-underground",
+    "name": "Medal of Honor - Underground"
+  },
+  {
+    "id": "medievil",
+    "name": "MediEvil"
+  },
+  {
+    "id": "medievil-ii",
+    "name": "MediEvil II"
+  },
+  {
+    "id": "mega-man-8",
+    "name": "Mega Man 8"
+  },
+  {
+    "id": "mega-man-legends",
+    "name": "Mega Man Legends"
+  },
+  {
+    "id": "mega-man-legends-2",
+    "name": "Mega Man Legends 2"
+  },
+  {
+    "id": "mega-man-x4",
+    "name": "Mega Man X4"
+  },
+  {
+    "id": "mega-man-x5",
+    "name": "Mega Man X5"
+  },
+  {
+    "id": "mega-man-x6",
+    "name": "Mega Man X6"
+  },
+  {
+    "id": "men-in-black-the-series-crashdown",
+    "name": "Men in Black - The Series - Crashdown"
+  },
+  {
+    "id": "metal-gear-solid",
+    "name": "Metal Gear Solid"
+  },
+  {
+    "id": "metal-gear-solid-vr-missions",
+    "name": "Metal Gear Solid - VR Missions"
+  },
+  {
+    "id": "metal-slug-x",
+    "name": "Metal Slug X"
+  },
+  {
+    "id": "michelin-rally-masters-race-of-champions",
+    "name": "Michelin Rally Masters - Race of Champions"
+  },
+  {
+    "id": "micro-machines-v3",
+    "name": "Micro Machines V3"
+  },
+  {
+    "id": "mike-tyson-boxing",
+    "name": "Mike Tyson Boxing"
+  },
+  {
+    "id": "miracle-space-race",
+    "name": "Miracle Space Race"
+  },
+  {
+    "id": "miss-spiders-tea-party",
+    "name": "Miss Spider's Tea Party"
+  },
+  {
+    "id": "missile-command",
+    "name": "Missile Command"
+  },
+  {
+    "id": "mission-impossible",
+    "name": "Mission - Impossible"
+  },
+  {
+    "id": "mobil-1-rally-championship",
+    "name": "Mobil 1 Rally Championship"
+  },
+  {
+    "id": "mobile-armor",
+    "name": "Mobile Armor"
+  },
+  {
+    "id": "mobile-light-force",
+    "name": "Mobile Light Force"
+  },
+  {
+    "id": "mona-and-moki-1-drive-me-wild",
+    "name": "Mona & Moki 1 - Drive Me Wild!",
+    "pictures": false
+  },
+  {
+    "id": "mona-and-moki-2-drive-me-wilder",
+    "name": "Mona & Moki 2 - Drive Me Wilder!",
+    "pictures": false
+  },
+  {
+    "id": "monaco-grand-prix",
+    "name": "Monaco Grand Prix"
+  },
+  {
+    "id": "monkey-hero",
+    "name": "Monkey Hero"
+  },
+  {
+    "id": "monkey-magic",
+    "name": "Monkey Magic"
+  },
+  {
+    "id": "monopoly",
+    "name": "Monopoly"
+  },
+  {
+    "id": "monster-bass",
+    "name": "Monster Bass"
+  },
+  {
+    "id": "monster-rancher",
+    "name": "Monster Rancher"
+  },
+  {
+    "id": "monster-rancher-2",
+    "name": "Monster Rancher 2"
+  },
+  {
+    "id": "monster-rancher-battle-card-episode-ii",
+    "name": "Monster Rancher Battle Card - Episode II"
+  },
+  {
+    "id": "monster-rancher-hop-a-bout",
+    "name": "Monster Rancher Hop-A-Bout"
+  },
+  {
+    "id": "monsterseed",
+    "name": "MonsterSeed"
+  },
+  {
+    "id": "mort-the-chicken",
+    "name": "Mort the Chicken"
+  },
+  {
+    "id": "mortal-kombat-3",
+    "name": "Mortal Kombat 3"
+  },
+  {
+    "id": "mortal-kombat-4",
+    "name": "Mortal Kombat 4"
+  },
+  {
+    "id": "mortal-kombat-mythologies-sub-zero",
+    "name": "Mortal Kombat Mythologies - Sub-Zero"
+  },
+  {
+    "id": "mortal-kombat-special-forces",
+    "name": "Mortal Kombat - Special Forces"
+  },
+  {
+    "id": "mortal-kombat-trilogy",
+    "name": "Mortal Kombat Trilogy"
+  },
+  {
+    "id": "moto-racer",
+    "name": "Moto Racer"
+  },
+  {
+    "id": "moto-racer-2",
+    "name": "Moto Racer 2"
+  },
+  {
+    "id": "moto-racer-world-tour",
+    "name": "Moto Racer World Tour"
+  },
+  {
+    "id": "motocross-mania",
+    "name": "Motocross Mania"
+  },
+  {
+    "id": "motocross-mania-2",
+    "name": "Motocross Mania 2"
+  },
+  {
+    "id": "motor-toon-grand-prix",
+    "name": "Motor Toon Grand Prix"
+  },
+  {
+    "id": "motorhead",
+    "name": "Motorhead"
+  },
+  {
+    "id": "mr-driller",
+    "name": "Mr. Driller"
+  },
+  {
+    "id": "ms-pac-man-maze-madness",
+    "name": "Ms. Pac-Man Maze Madness"
+  },
+  {
+    "id": "mtv-celebrity-deathmatch",
+    "name": "MTV Celebrity Deathmatch"
+  },
+  {
+    "id": "mtv-music-generator",
+    "name": "MTV Music Generator"
+  },
+  {
+    "id": "mtv-sports-pure-ride",
+    "name": "MTV Sports - Pure Ride"
+  },
+  {
+    "id": "mtv-sports-skateboarding-featuring-andy-macdonald",
+    "name": "MTV Sports - Skateboarding featuring Andy Macdonald"
+  },
+  {
+    "id": "mtv-sports-snowboarding",
+    "name": "MTV Sports - Snowboarding"
+  },
+  {
+    "id": "mtv-sports-t-j-lavins-ultimate-bmx",
+    "name": "MTV Sports - T.J. Lavin's Ultimate BMX"
+  },
+  {
+    "id": "muppet-monster-adventure",
+    "name": "Muppet Monster Adventure"
+  },
+  {
+    "id": "muppet-racemania",
+    "name": "Muppet RaceMania"
+  },
+  {
+    "id": "my-disney-kitchen",
+    "name": "My Disney Kitchen"
+  },
+  {
+    "id": "myst",
+    "name": "Myst"
+  },
+  {
+    "id": "n-gen-racing",
+    "name": "N-Gen Racing"
+  },
+  {
+    "id": "n2o-nitrous-oxide",
+    "name": "N2O - Nitrous Oxide"
+  },
+  {
+    "id": "nagano-winter-olympics-98",
+    "name": "Nagano Winter Olympics '98"
+  },
+  {
+    "id": "namco-museum-vol-1",
+    "name": "Namco Museum Vol. 1"
+  },
+  {
+    "id": "namco-museum-vol-2",
+    "name": "Namco Museum Vol. 2"
+  },
+  {
+    "id": "namco-museum-vol-3",
+    "name": "Namco Museum Vol. 3"
+  },
+  {
+    "id": "namco-museum-vol-4",
+    "name": "Namco Museum Vol. 4"
+  },
+  {
+    "id": "namco-museum-vol-5",
+    "name": "Namco Museum Vol. 5"
+  },
+  {
+    "id": "nanotek-warrior",
+    "name": "NanoTek Warrior"
+  },
+  {
+    "id": "nascar-2000",
+    "name": "NASCAR 2000"
+  },
+  {
+    "id": "nascar-2001",
+    "name": "NASCAR 2001"
+  },
+  {
+    "id": "nascar-98",
+    "name": "NASCAR 98"
+  },
+  {
+    "id": "nascar-98-collectors-edition",
+    "name": "NASCAR 98 Collector's Edition"
+  },
+  {
+    "id": "nascar-99",
+    "name": "NASCAR 99"
+  },
+  {
+    "id": "nascar-99-legacy",
+    "name": "NASCAR 99 Legacy"
+  },
+  {
+    "id": "nascar-heat",
+    "name": "NASCAR Heat"
+  },
+  {
+    "id": "nascar-racing",
+    "name": "NASCAR Racing"
+  },
+  {
+    "id": "nascar-rumble",
+    "name": "NASCAR Rumble"
+  },
+  {
+    "id": "nascar-thunder-2002",
+    "name": "NASCAR Thunder 2002"
+  },
+  {
+    "id": "nascar-thunder-2003",
+    "name": "NASCAR Thunder 2003"
+  },
+  {
+    "id": "nascar-thunder-2004",
+    "name": "NASCAR Thunder 2004"
+  },
+  {
+    "id": "nectaris-military-madness",
+    "name": "Nectaris - Military Madness"
+  },
+  {
+    "id": "need-for-speed-high-stakes",
+    "name": "Need for Speed - High Stakes"
+  },
+  {
+    "id": "need-for-speed-ii",
+    "name": "Need for Speed II"
+  },
+  {
+    "id": "need-for-speed-iii-hot-pursuit",
+    "name": "Need for Speed III - Hot Pursuit"
+  },
+  {
+    "id": "need-for-speed-porsche-unleashed",
+    "name": "Need for Speed - Porsche Unleashed"
+  },
+  {
+    "id": "need-for-speed-v-rally",
+    "name": "Need for Speed - V-Rally"
+  },
+  {
+    "id": "need-for-speed-v-rally-2",
+    "name": "Need for Speed - V-Rally 2"
+  },
+  {
+    "id": "newman-haas-racing",
+    "name": "Newman Haas Racing"
+  },
+  {
+    "id": "nick-jr-dora-the-explorer-barnyard-buddies",
+    "name": "Nick Jr. Dora the Explorer - Barnyard Buddies"
+  },
+  {
+    "id": "nickelodeon-rocket-power-team-rocket-rescue",
+    "name": "Nickelodeon Rocket Power - Team Rocket Rescue"
+  },
+  {
+    "id": "nickelodeon-rugrats-in-paris-the-movie",
+    "name": "Nickelodeon Rugrats in Paris - The Movie"
+  },
+  {
+    "id": "nickelodeon-rugrats-search-for-reptar",
+    "name": "Nickelodeon Rugrats - Search for Reptar"
+  },
+  {
+    "id": "nickelodeon-rugrats-studio-tour",
+    "name": "Nickelodeon Rugrats - Studio Tour"
+  },
+  {
+    "id": "nickelodeon-rugrats-totally-angelica",
+    "name": "Nickelodeon Rugrats - Totally Angelica"
+  },
+  {
+    "id": "nickelodeon-spongebob-squarepants-supersponge",
+    "name": "Nickelodeon SpongeBob SquarePants - SuperSponge"
+  },
+  {
+    "id": "nicktoons-racing",
+    "name": "Nicktoons Racing"
+  },
+  {
+    "id": "nightmare-creatures",
+    "name": "Nightmare Creatures"
+  },
+  {
+    "id": "nightmare-creatures-ii",
+    "name": "Nightmare Creatures II"
+  },
+  {
+    "id": "ninja-shadow-of-darkness",
+    "name": "Ninja - Shadow of Darkness"
+  },
+  {
+    "id": "no-fear-downhill-mountain-bike-racing",
+    "name": "No Fear Downhill Mountain Bike Racing"
+  },
+  {
+    "id": "no-one-can-stop-mr-domino",
+    "name": "No One Can Stop Mr. Domino"
+  },
+  {
+    "id": "norse-by-norsewest-the-return-of-the-lost-vikings",
+    "name": "Norse by Norsewest - The Return of the Lost Vikings"
+  },
+  {
+    "id": "novastorm",
+    "name": "Novastorm"
+  },
+  {
+    "id": "nuclear-strike",
+    "name": "Nuclear Strike"
+  },
+  {
+    "id": "o-d-t",
+    "name": "O.D.T."
+  },
+  {
+    "id": "oddworld-abes-exoddus",
+    "name": "Oddworld - Abe's Exoddus"
+  },
+  {
+    "id": "oddworld-abes-oddysee",
+    "name": "Oddworld - Abe's Oddysee"
+  },
+  {
+    "id": "off-world-interceptor-extreme",
+    "name": "Off-World Interceptor Extreme"
+  },
+  {
+    "id": "ogre-battle-limited-edition",
+    "name": "Ogre Battle - Limited Edition"
+  },
+  {
+    "id": "olympic-soccer",
+    "name": "Olympic Soccer"
+  },
+  {
+    "id": "olympic-summer-games",
+    "name": "Olympic Summer Games"
+  },
+  {
+    "id": "omega-boost",
+    "name": "Omega Boost"
+  },
+  {
+    "id": "one",
+    "name": "One"
+  },
+  {
+    "id": "one-piece-mansion",
+    "name": "One Piece Mansion"
+  },
+  {
+    "id": "overblood",
+    "name": "OverBlood"
+  },
+  {
+    "id": "p-k-s-math-studio",
+    "name": "P.K.'s Math Studio"
+  },
+  {
+    "id": "p-k-s-place-1-party-on-the-patio",
+    "name": "P.K.'s Place 1 - Party on the Patio!"
+  },
+  {
+    "id": "p-k-s-place-2-hoopo-at-sea",
+    "name": "P.K.'s Place 2 - Hoopo at Sea!"
+  },
+  {
+    "id": "p-k-s-place-3-carlos-at-the-races",
+    "name": "P.K.'s Place 3 - Carlos at the Races!"
+  },
+  {
+    "id": "p-k-s-place-4-daphne-and-the-seventh-wonder",
+    "name": "P.K.'s Place 4 - Daphne and the Seventh Wonder"
+  },
+  {
+    "id": "pac-man-world-20th-anniversary",
+    "name": "Pac-Man World - 20th Anniversary"
+  },
+  {
+    "id": "pajama-sam-you-are-what-you-eat-from-your-head-to-your-feet",
+    "name": "Pajama Sam - You Are What You Eat from Your Head to Your Feet"
+  },
+  {
+    "id": "pandemonium",
+    "name": "Pandemonium!"
+  },
+  {
+    "id": "pandemonium-2",
+    "name": "Pandemonium 2"
+  },
+  {
+    "id": "panzer-front",
+    "name": "Panzer Front"
+  },
+  {
+    "id": "panzer-general",
+    "name": "Panzer General"
+  },
+  {
+    "id": "parappa-the-rapper",
+    "name": "PaRappa the Rapper"
+  },
+  {
+    "id": "parasite-eve",
+    "name": "Parasite Eve"
+  },
+  {
+    "id": "parasite-eve-ii",
+    "name": "Parasite Eve II"
+  },
+  {
+    "id": "patriotic-pinball",
+    "name": "Patriotic Pinball"
+  },
+  {
+    "id": "peak-performance",
+    "name": "Peak Performance"
+  },
+  {
+    "id": "perfect-weapon",
+    "name": "Perfect Weapon"
+  },
+  {
+    "id": "persona",
+    "name": "Persona"
+  },
+  {
+    "id": "persona-2-eternal-punishment",
+    "name": "Persona 2 - Eternal Punishment"
+  },
+  {
+    "id": "peter-jacobsens-golden-tee-golf",
+    "name": "Peter Jacobsen's Golden Tee Golf"
+  },
+  {
+    "id": "peter-pan-in-disneys-return-to-never-land",
+    "name": "Peter Pan in Disney's Return to Never Land"
+  },
+  {
+    "id": "pga-tour-96",
+    "name": "PGA Tour 96"
+  },
+  {
+    "id": "pga-tour-97",
+    "name": "PGA Tour 97"
+  },
+  {
+    "id": "pga-tour-98",
+    "name": "PGA Tour 98"
+  },
+  {
+    "id": "philosoma",
+    "name": "Philosoma"
+  },
+  {
+    "id": "phix-the-adventure",
+    "name": "Phix - The Adventure"
+  },
+  {
+    "id": "pink-panther-pinkadelic-pursuit",
+    "name": "Pink Panther - Pinkadelic Pursuit"
+  },
+  {
+    "id": "pinobee",
+    "name": "Pinobee"
+  },
+  {
+    "id": "pipe-dreams-3d",
+    "name": "Pipe Dreams 3D"
+  },
+  {
+    "id": "pitball",
+    "name": "Pitball"
+  },
+  {
+    "id": "pitfall-3d-beyond-the-jungle",
+    "name": "Pitfall 3D - Beyond the Jungle"
+  },
+  {
+    "id": "planet-of-the-apes",
+    "name": "Planet of the Apes"
+  },
+  {
+    "id": "play-with-the-teletubbies",
+    "name": "Play with the Teletubbies"
+  },
+  {
+    "id": "pocket-fighter",
+    "name": "Pocket Fighter"
+  },
+  {
+    "id": "poed",
+    "name": "PO'ed"
+  },
+  {
+    "id": "point-blank",
+    "name": "Point Blank"
+  },
+  {
+    "id": "point-blank-2",
+    "name": "Point Blank 2"
+  },
+  {
+    "id": "point-blank-3",
+    "name": "Point Blank 3"
+  },
+  {
+    "id": "polaris-snocross",
+    "name": "Polaris SnoCross"
+  },
+  {
+    "id": "pong-the-next-level",
+    "name": "Pong - The Next Level"
+  },
+  {
+    "id": "pool-hustler",
+    "name": "Pool Hustler"
+  },
+  {
+    "id": "populous-the-beginning",
+    "name": "Populous - The Beginning"
+  },
+  {
+    "id": "porsche-challenge",
+    "name": "Porsche Challenge"
+  },
+  {
+    "id": "power-move-pro-wrestling",
+    "name": "Power Move Pro Wrestling"
+  },
+  {
+    "id": "power-play-sports-trivia",
+    "name": "Power Play - Sports Trivia"
+  },
+  {
+    "id": "power-serve-3d-tennis",
+    "name": "Power Serve 3D Tennis"
+  },
+  {
+    "id": "power-shovel",
+    "name": "Power Shovel"
+  },
+  {
+    "id": "power-spike-pro-beach-volleyball",
+    "name": "Power Spike - Pro Beach Volleyball"
+  },
+  {
+    "id": "powerslave",
+    "name": "Powerslave"
+  },
+  {
+    "id": "poy-poy",
+    "name": "Poy Poy"
+  },
+  {
+    "id": "primal-rage",
+    "name": "Primal Rage"
+  },
+  {
+    "id": "pro-18-world-tour-golf",
+    "name": "Pro 18 - World Tour Golf"
+  },
+  {
+    "id": "pro-pinball",
+    "name": "Pro-Pinball"
+  },
+  {
+    "id": "pro-pinball-big-race-usa",
+    "name": "Pro Pinball - Big Race USA",
+    "known": [
+      {
+        "problem": "no-picture"
+      }
+    ]
+  },
+  {
+    "id": "pro-pinball-fantastic-journey",
+    "name": "Pro Pinball - Fantastic Journey",
+    "known": [
+      {
+        "problem": "no-picture"
+      }
+    ]
+  },
+  {
+    "id": "pro-pinball-timeshock",
+    "name": "Pro Pinball - Timeshock!",
+    "known": [
+      {
+        "problem": "no-picture"
+      }
+    ]
+  },
+  {
+    "id": "professional-underground-league-of-pain",
+    "name": "Professional Underground League of Pain"
+  },
+  {
+    "id": "project-horned-owl",
+    "name": "Project - Horned Owl"
+  },
+  {
+    "id": "project-overkill",
+    "name": "Project Overkill"
+  },
+  {
+    "id": "psybadek",
+    "name": "Psybadek"
+  },
+  {
+    "id": "psychic-detective",
+    "name": "Psychic Detective"
+  },
+  {
+    "id": "psychic-force",
+    "name": "Psychic Force"
+  },
+  {
+    "id": "punky-skunk",
+    "name": "Punky Skunk"
+  },
+  {
+    "id": "putter-golf",
+    "name": "Putter Golf"
+  },
+  {
+    "id": "puzznic",
+    "name": "Puzznic"
+  },
+  {
+    "id": "q-bert",
+    "name": "Q-bert"
+  },
+  {
+    "id": "qix-neo",
+    "name": "Qix Neo"
+  },
+  {
+    "id": "quaddle-family-mysteries-the-1-the-case-of-the-scarce-scarab-lob",
+    "name": "Quaddle Family Mysteries, The 1 - The Case of the Scarce Scarab - Lobby & Kitchen"
+  },
+  {
+    "id": "quaddle-family-mysteries-the-2-the-case-of-the-scarce-scarab-gar",
+    "name": "Quaddle Family Mysteries, The 2 - The Case of the Scarce Scarab - Garden"
+  },
+  {
+    "id": "quaddle-family-mysteries-the-3-the-case-of-the-scarce-scarab-par",
+    "name": "Quaddle Family Mysteries, The 3 - The Case of the Scarce Scarab - Parlor & Family Room"
+  },
+  {
+    "id": "quake-ii",
+    "name": "Quake II"
+  },
+  {
+    "id": "r-c-stunt-copter",
+    "name": "R-C Stunt Copter"
+  },
+  {
+    "id": "r-type-delta",
+    "name": "R-Type Delta"
+  },
+  {
+    "id": "r-types",
+    "name": "R-Types"
+  },
+  {
+    "id": "r4-ridge-racer-type-4",
+    "name": "R4 - Ridge Racer Type 4"
+  },
+  {
+    "id": "racing",
+    "name": "Racing"
+  },
+  {
+    "id": "rage-racer",
+    "name": "Rage Racer"
+  },
+  {
+    "id": "rageball",
+    "name": "Rageball"
+  },
+  {
+    "id": "railroad-tycoon-ii",
+    "name": "Railroad Tycoon II"
+  },
+  {
+    "id": "rally-cross",
+    "name": "Rally Cross"
+  },
+  {
+    "id": "rally-cross-2",
+    "name": "Rally Cross 2"
+  },
+  {
+    "id": "rampage-2-universal-tour",
+    "name": "Rampage 2 - Universal Tour"
+  },
+  {
+    "id": "rampage-through-time",
+    "name": "Rampage - Through Time"
+  },
+  {
+    "id": "rampage-world-tour",
+    "name": "Rampage - World Tour"
+  },
+  {
+    "id": "rascal",
+    "name": "Rascal"
+  },
+  {
+    "id": "rascal-racers",
+    "name": "Rascal Racers"
+  },
+  {
+    "id": "rat-attack",
+    "name": "Rat Attack!"
+  },
+  {
+    "id": "ray-tracers",
+    "name": "Ray Tracers"
+  },
+  {
+    "id": "raycrisis-series-termination",
+    "name": "RayCrisis - Series Termination"
+  },
+  {
+    "id": "rayman",
+    "name": "Rayman"
+  },
+  {
+    "id": "rayman-2-the-great-escape",
+    "name": "Rayman 2 - The Great Escape"
+  },
+  {
+    "id": "rayman-brain-games",
+    "name": "Rayman Brain Games"
+  },
+  {
+    "id": "rayman-rush",
+    "name": "Rayman Rush"
+  },
+  {
+    "id": "raystorm",
+    "name": "RayStorm"
+  },
+  {
+    "id": "razor-freestyle-scooter",
+    "name": "Razor Freestyle Scooter"
+  },
+  {
+    "id": "razor-racing",
+    "name": "Razor Racing"
+  },
+  {
+    "id": "rc-de-go",
+    "name": "RC de Go!"
+  },
+  {
+    "id": "rc-helicopter",
+    "name": "RC Helicopter"
+  },
+  {
+    "id": "rc-revenge",
+    "name": "RC Revenge"
+  },
+  {
+    "id": "re-loaded-the-hardcore-sequel",
+    "name": "Re-Loaded - The Hardcore Sequel"
+  },
+  {
+    "id": "re-volt",
+    "name": "Re-Volt"
+  },
+  {
+    "id": "ready-2-rumble-boxing",
+    "name": "Ready 2 Rumble Boxing"
+  },
+  {
+    "id": "ready-2-rumble-boxing-round-2",
+    "name": "Ready 2 Rumble Boxing - Round 2"
+  },
+  {
+    "id": "reboot",
+    "name": "ReBoot"
+  },
+  {
+    "id": "red-asphalt",
+    "name": "Red Asphalt",
+    "known": [
+      {
+        "problem": "no-picture"
+      }
+    ]
+  },
+  {
+    "id": "reel-fishing",
+    "name": "Reel Fishing"
+  },
+  {
+    "id": "reel-fishing-ii",
+    "name": "Reel Fishing II"
+  },
+  {
+    "id": "renegade-racers",
+    "name": "Renegade Racers"
+  },
+  {
+    "id": "rescue-copter",
+    "name": "Rescue Copter"
+  },
+  {
+    "id": "rescue-heroes-molten-menace",
+    "name": "Rescue Heroes - Molten Menace"
+  },
+  {
+    "id": "resident-evil",
+    "name": "Resident Evil"
+  },
+  {
+    "id": "resident-evil-2",
+    "name": "Resident Evil 2"
+  },
+  {
+    "id": "resident-evil-2-dual-shock-ver",
+    "name": "Resident Evil 2 - Dual Shock Ver."
+  },
+  {
+    "id": "resident-evil-3-nemesis",
+    "name": "Resident Evil 3 - Nemesis"
+  },
+  {
+    "id": "resident-evil-directors-cut",
+    "name": "Resident Evil - Director's Cut"
+  },
+  {
+    "id": "resident-evil-directors-cut-dual-shock-ver",
+    "name": "Resident Evil - Director's Cut - Dual Shock Ver."
+  },
+  {
+    "id": "resident-evil-survivor",
+    "name": "Resident Evil - Survivor"
+  },
+  {
+    "id": "return-fire",
+    "name": "Return Fire"
+  },
+  {
+    "id": "revolution-x-music-is-the-weapon",
+    "name": "Revolution X - Music Is the Weapon"
+  },
+  {
+    "id": "rhapsody-a-musical-adventure",
+    "name": "Rhapsody - A Musical Adventure"
+  },
+  {
+    "id": "ridge-racer",
+    "name": "Ridge Racer"
+  },
+  {
+    "id": "ridge-racer-revolution",
+    "name": "Ridge Racer Revolution"
+  },
+  {
+    "id": "rise-2-resurrection",
+    "name": "Rise 2 - Resurrection"
+  },
+  {
+    "id": "rising-zan-the-samurai-gunman",
+    "name": "Rising Zan - The Samurai Gunman"
+  },
+  {
+    "id": "risk-the-game-of-global-domination",
+    "name": "Risk - The Game of Global Domination"
+  },
+  {
+    "id": "rival-schools-united-by-fate",
+    "name": "Rival Schools - United by Fate"
+  },
+  {
+    "id": "riven-the-sequel-to-myst",
+    "name": "Riven - The Sequel to Myst"
+  },
+  {
+    "id": "road-and-track-presents-the-need-for-speed",
+    "name": "Road & Track Presents - The Need for Speed"
+  },
+  {
+    "id": "road-rash",
+    "name": "Road Rash"
+  },
+  {
+    "id": "road-rash-3d",
+    "name": "Road Rash 3D"
+  },
+  {
+    "id": "road-rash-jailbreak",
+    "name": "Road Rash - Jailbreak"
+  },
+  {
+    "id": "road-writer",
+    "name": "Road Writer"
+  },
+  {
+    "id": "roadsters",
+    "name": "Roadsters"
+  },
+  {
+    "id": "robo-pit",
+    "name": "Robo Pit"
+  },
+  {
+    "id": "robo-pit-2",
+    "name": "Robo Pit 2"
+  },
+  {
+    "id": "robotron-x",
+    "name": "Robotron X"
+  },
+  {
+    "id": "rock-em-sock-em-robots-arena",
+    "name": "Rock 'Em Sock 'Em Robots Arena"
+  },
+  {
+    "id": "rogue-trip-vacation-2012",
+    "name": "Rogue Trip - Vacation 2012"
+  },
+  {
+    "id": "roll-away",
+    "name": "Roll Away"
+  },
+  {
+    "id": "rollcage",
+    "name": "Rollcage"
+  },
+  {
+    "id": "rollcage-stage-ii",
+    "name": "Rollcage Stage II"
+  },
+  {
+    "id": "romance-of-the-three-kingdoms-iv-wall-of-fire",
+    "name": "Romance of the Three Kingdoms IV - Wall of Fire"
+  },
+  {
+    "id": "romance-of-the-three-kingdoms-vi-awakening-of-the-dragon",
+    "name": "Romance of the Three Kingdoms VI - Awakening of the Dragon"
+  },
+  {
+    "id": "rosco-mcqueen-firefighter-extreme",
+    "name": "Rosco McQueen Firefighter Extreme"
+  },
+  {
+    "id": "roswell-conspiracies-aliens-myths-and-legends",
+    "name": "Roswell Conspiracies - Aliens, Myths & Legends"
+  },
+  {
+    "id": "rpg-maker",
+    "name": "RPG Maker"
+  },
+  {
+    "id": "runabout-2",
+    "name": "Runabout 2"
+  },
+  {
+    "id": "running-wild",
+    "name": "Running Wild"
+  },
+  {
+    "id": "rush-hour",
+    "name": "Rush Hour"
+  },
+  {
+    "id": "rushdown",
+    "name": "Rushdown"
+  },
+  {
+    "id": "s-c-a-r-s",
+    "name": "S.C.A.R.S."
+  },
+  {
+    "id": "sabans-power-rangers-lightspeed-rescue",
+    "name": "Saban's Power Rangers - Lightspeed Rescue"
+  },
+  {
+    "id": "sabans-power-rangers-time-force",
+    "name": "Saban's Power Rangers - Time Force"
+  },
+  {
+    "id": "sabans-power-rangers-zeo-full-tilt-battle-pinball",
+    "name": "Saban's Power Rangers Zeo - Full Tilt Battle Pinball"
+  },
+  {
+    "id": "sabrina-the-teenage-witch-a-twitch-in-time",
+    "name": "Sabrina the Teenage Witch - A Twitch in Time!"
+  },
+  {
+    "id": "saga-frontier",
+    "name": "SaGa Frontier",
+    "known": [
+      {
+        "problem": "no-picture"
+      }
+    ]
+  },
+  {
+    "id": "saga-frontier-2",
+    "name": "SaGa Frontier 2"
+  },
+  {
+    "id": "saiyuki-journey-west",
+    "name": "Saiyuki - Journey West"
+  },
+  {
+    "id": "saltwater-sportfishing",
+    "name": "Saltwater Sportfishing"
+  },
+  {
+    "id": "sammy-sosa-high-heat-baseball-2001",
+    "name": "Sammy Sosa High Heat Baseball 2001"
+  },
+  {
+    "id": "sammy-sosa-softball-slam",
+    "name": "Sammy Sosa Softball Slam"
+  },
+  {
+    "id": "samurai-shodown-iii-blades-of-blood",
+    "name": "Samurai Shodown III - Blades of Blood"
+  },
+  {
+    "id": "samurai-shodown-warriors-rage",
+    "name": "Samurai Shodown - Warriors Rage"
+  },
+  {
+    "id": "san-francisco-rush-extreme-racing",
+    "name": "San Francisco Rush - Extreme Racing"
+  },
+  {
+    "id": "science-is-elementary-1",
+    "name": "Science Is Elementary 1"
+  },
+  {
+    "id": "science-is-elementary-2",
+    "name": "Science Is Elementary 2"
+  },
+  {
+    "id": "science-is-elementary-3",
+    "name": "Science Is Elementary 3"
+  },
+  {
+    "id": "scooby-doo-and-the-cyber-chase",
+    "name": "Scooby-Doo and the Cyber Chase"
+  },
+  {
+    "id": "scrabble",
+    "name": "Scrabble"
+  },
+  {
+    "id": "sea-doo-hydro-cross",
+    "name": "Sea-Doo Hydro Cross"
+  },
+  {
+    "id": "sentient",
+    "name": "Sentient"
+  },
+  {
+    "id": "sentinel-returns",
+    "name": "Sentinel Returns"
+  },
+  {
+    "id": "sesame-street-elmos-letter-adventure",
+    "name": "Sesame Street - Elmo's Letter Adventure"
+  },
+  {
+    "id": "sesame-street-elmos-number-journey",
+    "name": "Sesame Street - Elmo's Number Journey"
+  },
+  {
+    "id": "sesame-street-sports",
+    "name": "Sesame Street Sports"
+  },
+  {
+    "id": "shadow-madness",
+    "name": "Shadow Madness"
+  },
+  {
+    "id": "shadow-man",
+    "name": "Shadow Man"
+  },
+  {
+    "id": "shadow-master",
+    "name": "Shadow Master"
+  },
+  {
+    "id": "shadow-tower",
+    "name": "Shadow Tower"
+  },
+  {
+    "id": "shanghai-true-valor",
+    "name": "Shanghai - True Valor"
+  },
+  {
+    "id": "sheep",
+    "name": "Sheep"
+  },
+  {
+    "id": "shellshock",
+    "name": "Shellshock"
+  },
+  {
+    "id": "shipwreckers",
+    "name": "Shipwreckers!"
+  },
+  {
+    "id": "shockwave-assault",
+    "name": "Shockwave Assault"
+  },
+  {
+    "id": "shrek-treasure-hunt",
+    "name": "Shrek Treasure Hunt"
+  },
+  {
+    "id": "silent-bomber",
+    "name": "Silent Bomber"
+  },
+  {
+    "id": "silent-hill",
+    "name": "Silent Hill"
+  },
+  {
+    "id": "silhouette-mirage",
+    "name": "Silhouette Mirage"
+  },
+  {
+    "id": "silverload",
+    "name": "Silverload"
+  },
+  {
+    "id": "simcity-2000",
+    "name": "SimCity 2000"
+  },
+  {
+    "id": "simtheme-park",
+    "name": "SimTheme Park"
+  },
+  {
+    "id": "skeleton-warriors",
+    "name": "Skeleton Warriors"
+  },
+  {
+    "id": "skullmonkeys",
+    "name": "Skullmonkeys"
+  },
+  {
+    "id": "skydiving-extreme",
+    "name": "Skydiving Extreme"
+  },
+  {
+    "id": "slam-n-jam-96-featuring-magic-and-kareem",
+    "name": "Slam 'n Jam '96 featuring Magic & Kareem"
+  },
+  {
+    "id": "slamscape",
+    "name": "Slamscape"
+  },
+  {
+    "id": "sled-storm",
+    "name": "Sled Storm"
+  },
+  {
+    "id": "slim-jim",
+    "name": "Slim Jim"
+  },
+  {
+    "id": "slots",
+    "name": "Slots"
+  },
+  {
+    "id": "small-soldiers",
+    "name": "Small Soldiers"
+  },
+  {
+    "id": "smurf-racer",
+    "name": "Smurf Racer!"
+  },
+  {
+    "id": "snocross-championship-racing",
+    "name": "SnoCross Championship Racing"
+  },
+  {
+    "id": "snowboarding",
+    "name": "Snowboarding"
+  },
+  {
+    "id": "sol-divide",
+    "name": "Sol Divide"
+  },
+  {
+    "id": "sorcerers-maze",
+    "name": "Sorcerer's Maze"
+  },
+  {
+    "id": "soul-blade",
+    "name": "Soul Blade"
+  },
+  {
+    "id": "soul-of-the-samurai",
+    "name": "Soul of the Samurai"
+  },
+  {
+    "id": "south-park",
+    "name": "South Park"
+  },
+  {
+    "id": "south-park-chefs-luv-shack",
+    "name": "South Park - Chef's Luv Shack"
+  },
+  {
+    "id": "south-park-rally",
+    "name": "South Park Rally"
+  },
+  {
+    "id": "soviet-strike",
+    "name": "Soviet Strike"
+  },
+  {
+    "id": "space-griffon-vf-9",
+    "name": "Space Griffon VF-9"
+  },
+  {
+    "id": "space-hulk-vengeance-of-the-blood-angels",
+    "name": "Space Hulk - Vengeance of the Blood Angels"
+  },
+  {
+    "id": "space-invaders",
+    "name": "Space Invaders"
+  },
+  {
+    "id": "space-jam",
+    "name": "Space Jam"
+  },
+  {
+    "id": "space-shot",
+    "name": "Space Shot"
+  },
+  {
+    "id": "spawn-the-eternal",
+    "name": "Spawn - The Eternal"
+  },
+  {
+    "id": "spec-ops-airborne-commando",
+    "name": "Spec Ops - Airborne Commando"
+  },
+  {
+    "id": "spec-ops-covert-assault",
+    "name": "Spec Ops - Covert Assault"
+  },
+  {
+    "id": "spec-ops-ranger-elite",
+    "name": "Spec Ops - Ranger Elite"
+  },
+  {
+    "id": "spec-ops-stealth-patrol",
+    "name": "Spec Ops - Stealth Patrol"
+  },
+  {
+    "id": "speed-punks",
+    "name": "Speed Punks"
+  },
+  {
+    "id": "speed-racer",
+    "name": "Speed Racer"
+  },
+  {
+    "id": "speedball-2100",
+    "name": "Speedball 2100"
+  },
+  {
+    "id": "spice-world",
+    "name": "Spice World"
+  },
+  {
+    "id": "spider-man",
+    "name": "Spider-Man"
+  },
+  {
+    "id": "spider-man-2-enter-electro",
+    "name": "Spider-Man 2 - Enter - Electro"
+  },
+  {
+    "id": "spider-the-video-game",
+    "name": "Spider - The Video Game"
+  },
+  {
+    "id": "spin-jam",
+    "name": "Spin Jam"
+  },
+  {
+    "id": "sports-car-gt",
+    "name": "Sports Car GT"
+  },
+  {
+    "id": "sports-superbike-2",
+    "name": "Sports Superbike 2"
+  },
+  {
+    "id": "spot-goes-to-hollywood",
+    "name": "Spot Goes to Hollywood"
+  },
+  {
+    "id": "spyro-2-riptos-rage",
+    "name": "Spyro 2 - Ripto's Rage!"
+  },
+  {
+    "id": "spyro-2-riptos-rage-crash-team-racing",
+    "name": "Spyro 2 - Ripto's Rage! + Crash Team Racing"
+  },
+  {
+    "id": "spyro-the-dragon",
+    "name": "Spyro the Dragon"
+  },
+  {
+    "id": "spyro-year-of-the-dragon",
+    "name": "Spyro - Year of the Dragon"
+  },
+  {
+    "id": "star-fighter",
+    "name": "Star Fighter"
+  },
+  {
+    "id": "star-gladiator-episode-i-final-crusade",
+    "name": "Star Gladiator - Episode I - Final Crusade"
+  },
+  {
+    "id": "star-ocean-the-second-story",
+    "name": "Star Ocean - The Second Story"
+  },
+  {
+    "id": "star-sweep",
+    "name": "Star Sweep"
+  },
+  {
+    "id": "star-trek-invasion",
+    "name": "Star Trek - Invasion"
+  },
+  {
+    "id": "star-wars-dark-forces",
+    "name": "Star Wars - Dark Forces"
+  },
+  {
+    "id": "star-wars-demolition",
+    "name": "Star Wars - Demolition"
+  },
+  {
+    "id": "star-wars-episode-i-jedi-power-battles",
+    "name": "Star Wars - Episode I - Jedi Power Battles"
+  },
+  {
+    "id": "star-wars-episode-i-the-phantom-menace",
+    "name": "Star Wars - Episode I - The Phantom Menace"
+  },
+  {
+    "id": "star-wars-masters-of-teras-kasi",
+    "name": "Star Wars - Masters of Teras Kasi"
+  },
+  {
+    "id": "star-wars-rebel-assault-ii-the-hidden-empire",
+    "name": "Star Wars - Rebel Assault II - The Hidden Empire"
+  },
+  {
+    "id": "starblade-alpha",
+    "name": "Starblade Alpha"
+  },
+  {
+    "id": "starfighter-sanvein",
+    "name": "Starfighter Sanvein"
+  },
+  {
+    "id": "starwinder-the-ultimate-space-race",
+    "name": "Starwinder - The Ultimate Space Race"
+  },
+  {
+    "id": "steel-harbinger",
+    "name": "Steel Harbinger"
+  },
+  {
+    "id": "steel-reign",
+    "name": "Steel Reign"
+  },
+  {
+    "id": "story-lane-theater-1",
+    "name": "Story Lane Theater 1"
+  },
+  {
+    "id": "story-lane-theater-2",
+    "name": "Story Lane Theater 2"
+  },
+  {
+    "id": "story-lane-theater-3",
+    "name": "Story Lane Theater 3"
+  },
+  {
+    "id": "story-lane-theater-4",
+    "name": "Story Lane Theater 4"
+  },
+  {
+    "id": "story-lane-theater-5",
+    "name": "Story Lane Theater 5"
+  },
+  {
+    "id": "str-at-e-s-1-match-a-batch",
+    "name": "Str.at.e.s. 1 - Match-A-Batch"
+  },
+  {
+    "id": "str-at-e-s-2-matchamania",
+    "name": "Str.at.e.s. 2 - Matchamania!"
+  },
+  {
+    "id": "str-at-e-s-3-title-this-title-that",
+    "name": "Str.at.e.s. 3 - Title This! Title That!"
+  },
+  {
+    "id": "str-at-e-s-4-titlerama",
+    "name": "Str.at.e.s. 4 - Titlerama!"
+  },
+  {
+    "id": "str-at-e-s-5-parallel-lives",
+    "name": "Str.at.e.s. 5 - Parallel Lives!"
+  },
+  {
+    "id": "str-at-e-s-6-analogy-ology",
+    "name": "Str.at.e.s. 6 - Analogy-ology!"
+  },
+  {
+    "id": "str-at-e-s-7-riddle-roundup",
+    "name": "Str.at.e.s. 7 - Riddle Roundup!"
+  },
+  {
+    "id": "str-at-e-s-8-riddle-wrangler",
+    "name": "Str.at.e.s. 8 - Riddle Wrangler!"
+  },
+  {
+    "id": "streak-hoverboard-racing",
+    "name": "Streak Hoverboard Racing"
+  },
+  {
+    "id": "street-fighter-alpha-2",
+    "name": "Street Fighter Alpha 2"
+  },
+  {
+    "id": "street-fighter-alpha-3",
+    "name": "Street Fighter Alpha 3"
+  },
+  {
+    "id": "street-fighter-alpha-warriors-dreams",
+    "name": "Street Fighter Alpha - Warriors' Dreams"
+  },
+  {
+    "id": "street-fighter-collection",
+    "name": "Street Fighter Collection"
+  },
+  {
+    "id": "street-fighter-collection-2",
+    "name": "Street Fighter Collection 2"
+  },
+  {
+    "id": "street-fighter-ex-plus-alpha",
+    "name": "Street Fighter EX Plus Alpha"
+  },
+  {
+    "id": "street-fighter-ex2-plus",
+    "name": "Street Fighter EX2 Plus"
+  },
+  {
+    "id": "street-fighter-the-movie",
+    "name": "Street Fighter - The Movie"
+  },
+  {
+    "id": "street-racer",
+    "name": "Street Racer"
+  },
+  {
+    "id": "street-racquetball",
+    "name": "Street Racquetball"
+  },
+  {
+    "id": "street-sk8er",
+    "name": "Street Sk8er"
+  },
+  {
+    "id": "street-sk8er-2",
+    "name": "Street Sk8er 2"
+  },
+  {
+    "id": "strider",
+    "name": "Strider"
+  },
+  {
+    "id": "strider-2",
+    "name": "Strider 2"
+  },
+  {
+    "id": "strike-point",
+    "name": "Strike Point"
+  },
+  {
+    "id": "striker-96",
+    "name": "Striker 96"
+  },
+  {
+    "id": "striker-pro-2000",
+    "name": "Striker Pro 2000"
+  },
+  {
+    "id": "strikers-1945",
+    "name": "Strikers 1945"
+  },
+  {
+    "id": "stuart-little-2",
+    "name": "Stuart Little 2"
+  },
+  {
+    "id": "suikoden",
+    "name": "Suikoden"
+  },
+  {
+    "id": "suikoden-ii",
+    "name": "Suikoden II"
+  },
+  {
+    "id": "super-bubble-pop",
+    "name": "Super Bubble Pop"
+  },
+  {
+    "id": "super-puzzle-fighter-ii-turbo",
+    "name": "Super Puzzle Fighter II Turbo"
+  },
+  {
+    "id": "super-shot-soccer",
+    "name": "Super Shot Soccer"
+  },
+  {
+    "id": "supercross-circuit",
+    "name": "SuperCross Circuit"
+  },
+  {
+    "id": "superstar-dance-club-1-hits",
+    "name": "Superstar Dance Club - 1 Hits!!!"
+  },
+  {
+    "id": "surf-riders",
+    "name": "Surf Riders"
+  },
+  {
+    "id": "swagman",
+    "name": "Swagman"
+  },
+  {
+    "id": "sydney-2000",
+    "name": "Sydney 2000",
+    "known": [
+      {
+        "problem": "no-picture"
+      }
+    ]
+  },
+  {
+    "id": "syndicate-wars",
+    "name": "Syndicate Wars"
+  },
+  {
+    "id": "syphon-filter",
+    "name": "Syphon Filter"
+  },
+  {
+    "id": "syphon-filter-2",
+    "name": "Syphon Filter 2"
+  },
+  {
+    "id": "syphon-filter-3",
+    "name": "Syphon Filter 3"
+  },
+  {
+    "id": "t-r-a-g-mission-of-mercy",
+    "name": "T.R.A.G. - Mission of Mercy"
+  },
+  {
+    "id": "tactics-ogre",
+    "name": "Tactics Ogre"
+  },
+  {
+    "id": "tai-fu-wrath-of-the-tiger",
+    "name": "T'ai Fu - Wrath of the Tiger"
+  },
+  {
+    "id": "tail-concerto",
+    "name": "Tail Concerto"
+  },
+  {
+    "id": "tail-of-the-sun",
+    "name": "Tail of the Sun"
+  },
+  {
+    "id": "tales-of-destiny",
+    "name": "Tales of Destiny"
+  },
+  {
+    "id": "tales-of-destiny-ii",
+    "name": "Tales of Destiny II"
+  },
+  {
+    "id": "tall-infinity",
+    "name": "Tall - Infinity"
+  },
+  {
+    "id": "team-buddies",
+    "name": "Team Buddies"
+  },
+  {
+    "id": "team-losi-rc-racer",
+    "name": "Team Losi RC Racer"
+  },
+  {
+    "id": "tecmo-stackers",
+    "name": "Tecmo Stackers"
+  },
+  {
+    "id": "tecmo-super-bowl",
+    "name": "Tecmo Super Bowl"
+  },
+  {
+    "id": "tecmo-world-golf-japan",
+    "name": "Tecmo World Golf - Japan"
+  },
+  {
+    "id": "tecmos-deception-invitation-to-darkness",
+    "name": "Tecmo's Deception - Invitation to Darkness"
+  },
+  {
+    "id": "tekken",
+    "name": "Tekken"
+  },
+  {
+    "id": "tekken-2",
+    "name": "Tekken 2"
+  },
+  {
+    "id": "tekken-3",
+    "name": "Tekken 3"
+  },
+  {
+    "id": "tempest-x3",
+    "name": "Tempest X3"
+  },
+  {
+    "id": "ten-pin-alley",
+    "name": "Ten Pin Alley"
+  },
+  {
+    "id": "tenchu-2-birth-of-the-stealth-assassins",
+    "name": "Tenchu 2 - Birth of the Stealth Assassins"
+  },
+  {
+    "id": "tenchu-stealth-assassins",
+    "name": "Tenchu - Stealth Assassins"
+  },
+  {
+    "id": "tennis",
+    "name": "Tennis"
+  },
+  {
+    "id": "tennis-arena",
+    "name": "Tennis Arena"
+  },
+  {
+    "id": "terry-pratchetts-discworld",
+    "name": "Terry Pratchett's Discworld"
+  },
+  {
+    "id": "test-drive-4",
+    "name": "Test Drive 4"
+  },
+  {
+    "id": "test-drive-5",
+    "name": "Test Drive 5"
+  },
+  {
+    "id": "test-drive-6",
+    "name": "Test Drive 6"
+  },
+  {
+    "id": "test-drive-le-mans",
+    "name": "Test Drive Le Mans"
+  },
+  {
+    "id": "test-drive-off-road",
+    "name": "Test Drive Off-Road",
+    "known": [
+      {
+        "problem": "no-picture"
+      }
+    ]
+  },
+  {
+    "id": "test-drive-off-road-2",
+    "name": "Test Drive Off-Road 2"
+  },
+  {
+    "id": "test-drive-off-road-3",
+    "name": "Test Drive Off-Road 3"
+  },
+  {
+    "id": "tetris-plus",
+    "name": "Tetris Plus"
+  },
+  {
+    "id": "the-adventures-of-lomax",
+    "name": "The Adventures of Lomax"
+  },
+  {
+    "id": "the-amazing-virtual-sea-monkeys",
+    "name": "The Amazing Virtual Sea-Monkeys"
+  },
+  {
+    "id": "the-bombing-islands",
+    "name": "The Bombing Islands"
+  },
+  {
+    "id": "the-cat-in-the-hat",
+    "name": "The Cat in the Hat"
+  },
+  {
+    "id": "the-chessmaster-3-d",
+    "name": "The Chessmaster 3-D"
+  },
+  {
+    "id": "the-city-of-lost-children",
+    "name": "The City of Lost Children"
+  },
+  {
+    "id": "the-crow-city-of-angels",
+    "name": "The Crow - City of Angels"
+  },
+  {
+    "id": "the-divide-enemies-within",
+    "name": "The Divide - Enemies Within"
+  },
+  {
+    "id": "the-dukes-of-hazzard-ii-daisy-dukes-it-out",
+    "name": "The Dukes of Hazzard II - Daisy Dukes It Out"
+  },
+  {
+    "id": "the-dukes-of-hazzard-racing-for-home",
+    "name": "The Dukes of Hazzard - Racing for Home",
+    "known": [
+      {
+        "problem": "no-picture"
+      }
+    ]
+  },
+  {
+    "id": "the-fifth-element",
+    "name": "The Fifth Element"
+  },
+  {
+    "id": "the-final-round",
+    "name": "The Final Round"
+  },
+  {
+    "id": "the-flintstones-bedrock-bowling",
+    "name": "The Flintstones - Bedrock Bowling"
+  },
+  {
+    "id": "the-game-of-life",
+    "name": "The Game of Life"
+  },
+  {
+    "id": "the-granstream-saga",
+    "name": "The Granstream Saga"
+  },
+  {
+    "id": "the-grinch",
+    "name": "The Grinch"
+  },
+  {
+    "id": "the-hive",
+    "name": "The Hive"
+  },
+  {
+    "id": "the-incredible-hulk-the-pantheon-saga",
+    "name": "The Incredible Hulk - The Pantheon Saga"
+  },
+  {
+    "id": "the-italian-job",
+    "name": "The Italian Job"
+  },
+  {
+    "id": "the-king-of-fighters-95",
+    "name": "The King of Fighters '95"
+  },
+  {
+    "id": "the-king-of-fighters-99",
+    "name": "The King of Fighters '99"
+  },
+  {
+    "id": "the-land-before-time-big-water-adventure",
+    "name": "The Land Before Time - Big Water Adventure"
+  },
+  {
+    "id": "the-land-before-time-great-valley-racing-adventure",
+    "name": "The Land Before Time - Great Valley Racing Adventure"
+  },
+  {
+    "id": "the-land-before-time-return-to-the-great-valley",
+    "name": "The Land Before Time - Return to the Great Valley"
+  },
+  {
+    "id": "the-legend-of-dragoon",
+    "name": "The Legend of Dragoon"
+  },
+  {
+    "id": "the-lost-world-jurassic-park",
+    "name": "The Lost World - Jurassic Park"
+  },
+  {
+    "id": "the-lost-world-jurassic-park-special-edition",
+    "name": "The Lost World - Jurassic Park - Special Edition"
+  },
+  {
+    "id": "the-misadventures-of-tron-bonne",
+    "name": "The Misadventures of Tron Bonne"
+  },
+  {
+    "id": "the-mummy",
+    "name": "The Mummy"
+  },
+  {
+    "id": "the-next-tetris",
+    "name": "The Next Tetris"
+  },
+  {
+    "id": "the-powerpuff-girls-chemical-x-traction",
+    "name": "The Powerpuff Girls - Chemical X-Traction"
+  },
+  {
+    "id": "the-raiden-project",
+    "name": "The Raiden Project"
+  },
+  {
+    "id": "the-secret-of-googol-1a-reshaping-googol-the-submarine",
+    "name": "The Secret of Googol 1a - Reshaping Googol - The Submarine"
+  },
+  {
+    "id": "the-secret-of-googol-1b-reshaping-googol-the-tower",
+    "name": "The Secret of Googol 1b - Reshaping Googol - The Tower"
+  },
+  {
+    "id": "the-secret-of-googol-2a-reshaping-googol-the-castle",
+    "name": "The Secret of Googol 2a - Reshaping Googol - The Castle"
+  },
+  {
+    "id": "the-secret-of-googol-2b-reshaping-googol-under-the-ocean",
+    "name": "The Secret of Googol 2b - Reshaping Googol - Under the Ocean"
+  },
+  {
+    "id": "the-secret-of-googol-3-the-googol-counting-fair-midways",
+    "name": "The Secret of Googol 3 - The Googol Counting Fair - Midways"
+  },
+  {
+    "id": "the-secret-of-googol-4-the-googol-counting-fair-corral-and-fun-h",
+    "name": "The Secret of Googol 4 - The Googol Counting Fair - Corral & Fun House"
+  },
+  {
+    "id": "the-secret-of-googol-5-googolfest-party-isle-and-toy-isle",
+    "name": "The Secret of Googol 5 - Googolfest - Party Isle & Toy Isle"
+  },
+  {
+    "id": "the-secret-of-googol-6-googolfest-arcade-isle-and-moon-feast-isl",
+    "name": "The Secret of Googol 6 - Googolfest - Arcade Isle & Moon Feast Isle"
+  },
+  {
+    "id": "the-secret-of-googol-7-eggs-all-around-egg-trek-and-balloon-picn",
+    "name": "The Secret of Googol 7 - Eggs All Around - Egg Trek & Balloon Picnic"
+  },
+  {
+    "id": "the-secret-of-googol-8-googol-gulch-general-store-and-math-arcad",
+    "name": "The Secret of Googol 8 - Googol Gulch - General Store & Math Arcade"
+  },
+  {
+    "id": "the-simpsons-wrestling",
+    "name": "The Simpsons Wrestling"
+  },
+  {
+    "id": "the-smurfs",
+    "name": "The Smurfs"
+  },
+  {
+    "id": "the-three-decoders-1-riddle-of-the-ring",
+    "name": "The Three Decoders 1 - Riddle of the Ring"
+  },
+  {
+    "id": "the-three-decoders-2-key-to-the-carousel",
+    "name": "The Three Decoders 2 - Key to the Carousel"
+  },
+  {
+    "id": "the-three-stooges",
+    "name": "The Three Stooges"
+  },
+  {
+    "id": "the-unholy-war",
+    "name": "The Unholy War"
+  },
+  {
+    "id": "the-weakest-link",
+    "name": "The Weakest Link"
+  },
+  {
+    "id": "the-wild-thornberrys-animal-adventures",
+    "name": "The Wild Thornberrys - Animal Adventures"
+  },
+  {
+    "id": "the-x-files",
+    "name": "The X-Files"
+  },
+  {
+    "id": "theme-hospital",
+    "name": "Theme Hospital"
+  },
+  {
+    "id": "theme-park",
+    "name": "Theme Park"
+  },
+  {
+    "id": "thousand-arms",
+    "name": "Thousand Arms"
+  },
+  {
+    "id": "thrasher-skate-and-destroy",
+    "name": "Thrasher - Skate and Destroy"
+  },
+  {
+    "id": "threads-of-fate",
+    "name": "Threads of Fate"
+  },
+  {
+    "id": "thunder-force-v-perfect-system",
+    "name": "Thunder Force V - Perfect System"
+  },
+  {
+    "id": "thunder-truck-rally",
+    "name": "Thunder Truck Rally"
+  },
+  {
+    "id": "thunderstrike-2",
+    "name": "Thunderstrike 2"
+  },
+  {
+    "id": "tiger-woods-99-pga-tour-golf",
+    "name": "Tiger Woods 99 PGA Tour Golf"
+  },
+  {
+    "id": "tiger-woods-pga-tour-2000",
+    "name": "Tiger Woods PGA Tour 2000"
+  },
+  {
+    "id": "tiger-woods-pga-tour-golf",
+    "name": "Tiger Woods PGA Tour Golf"
+  },
+  {
+    "id": "tigershark",
+    "name": "Tigershark"
+  },
+  {
+    "id": "time-commando",
+    "name": "Time Commando"
+  },
+  {
+    "id": "time-crisis",
+    "name": "Time Crisis"
+  },
+  {
+    "id": "time-crisis-project-titan",
+    "name": "Time Crisis - Project Titan"
+  },
+  {
+    "id": "timeless-jade-trade",
+    "name": "Timeless Jade Trade"
+  },
+  {
+    "id": "timeless-math-1-maya-search-and-rescue",
+    "name": "Timeless Math 1 - Maya, Search and Rescue"
+  },
+  {
+    "id": "timeless-math-2-maya-observatory",
+    "name": "Timeless Math 2 - Maya, Observatory"
+  },
+  {
+    "id": "timeless-math-3-maya-king-jaguars-village",
+    "name": "Timeless Math 3 - Maya, King Jaguar's Village"
+  },
+  {
+    "id": "timeless-math-4-lunar-base",
+    "name": "Timeless Math 4 - Lunar Base"
+  },
+  {
+    "id": "timeless-math-5-space-flight-rescue",
+    "name": "Timeless Math 5 - Space Flight Rescue"
+  },
+  {
+    "id": "timeless-math-6-brainswarm",
+    "name": "Timeless Math 6 - Brainswarm"
+  },
+  {
+    "id": "timeless-math-7-rover-recovery",
+    "name": "Timeless Math 7 - Rover Recovery"
+  },
+  {
+    "id": "tiny-tank",
+    "name": "Tiny Tank"
+  },
+  {
+    "id": "tiny-toon-adventures-pluckys-big-adventure",
+    "name": "Tiny Toon Adventures - Plucky's Big Adventure"
+  },
+  {
+    "id": "tiny-toon-adventures-the-great-beanstalk",
+    "name": "Tiny Toon Adventures - The Great Beanstalk"
+  },
+  {
+    "id": "tiny-toon-adventures-toonenstein-dare-to-scare",
+    "name": "Tiny Toon Adventures - Toonenstein - Dare to Scare!"
+  },
+  {
+    "id": "tnn-motor-sports-hardcore-4x4",
+    "name": "TNN Motor Sports HardCore 4X4"
+  },
+  {
+    "id": "tnn-motorsports-hardcore-tr",
+    "name": "TNN Motorsports HardCore TR"
+  },
+  {
+    "id": "tobal-no-1",
+    "name": "Tobal No. 1"
+  },
+  {
+    "id": "toca-2-touring-car-challenge",
+    "name": "TOCA 2 - Touring Car Challenge"
+  },
+  {
+    "id": "toca-championship-racing",
+    "name": "TOCA Championship Racing"
+  },
+  {
+    "id": "tokyo-highway-battle",
+    "name": "Tokyo Highway Battle"
+  },
+  {
+    "id": "tom-and-jerry-in-house-trap",
+    "name": "Tom and Jerry in House Trap"
+  },
+  {
+    "id": "tom-clancys-rainbow-six",
+    "name": "Tom Clancy's Rainbow Six"
+  },
+  {
+    "id": "tom-clancys-rainbow-six-lone-wolf",
+    "name": "Tom Clancy's Rainbow Six - Lone Wolf"
+  },
+  {
+    "id": "tom-clancys-rainbow-six-rogue-spear",
+    "name": "Tom Clancy's Rainbow Six - Rogue Spear"
+  },
+  {
+    "id": "tomb-raider",
+    "name": "Tomb Raider"
+  },
+  {
+    "id": "tomb-raider-chronicles",
+    "name": "Tomb Raider Chronicles"
+  },
+  {
+    "id": "tomb-raider-ii-starring-lara-croft",
+    "name": "Tomb Raider II - Starring Lara Croft"
+  },
+  {
+    "id": "tomb-raider-iii-adventures-of-lara-croft",
+    "name": "Tomb Raider III - Adventures of Lara Croft"
+  },
+  {
+    "id": "tomb-raider-the-last-revelation",
+    "name": "Tomb Raider - The Last Revelation"
+  },
+  {
+    "id": "tomba",
+    "name": "Tomba!"
+  },
+  {
+    "id": "tomba-2-the-evil-swine-return",
+    "name": "Tomba! 2 - The Evil Swine Return"
+  },
+  {
+    "id": "tonka-space-station",
+    "name": "Tonka Space Station"
+  },
+  {
+    "id": "tony-hawks-pro-skater",
+    "name": "Tony Hawk's Pro Skater"
+  },
+  {
+    "id": "tony-hawks-pro-skater-2",
+    "name": "Tony Hawk's Pro Skater 2"
+  },
+  {
+    "id": "tony-hawks-pro-skater-3",
+    "name": "Tony Hawk's Pro Skater 3"
+  },
+  {
+    "id": "tony-hawks-pro-skater-4",
+    "name": "Tony Hawk's Pro Skater 4"
+  },
+  {
+    "id": "top-gun-fire-at-will",
+    "name": "Top Gun - Fire at Will!"
+  },
+  {
+    "id": "top-shop",
+    "name": "Top Shop"
+  },
+  {
+    "id": "total-eclipse-turbo",
+    "name": "Total Eclipse Turbo"
+  },
+  {
+    "id": "transformers-beast-wars-transmetals",
+    "name": "Transformers - Beast Wars Transmetals"
+  },
+  {
+    "id": "trap-gunner",
+    "name": "Trap Gunner"
+  },
+  {
+    "id": "treasures-of-the-deep",
+    "name": "Treasures of the Deep"
+  },
+  {
+    "id": "trickn-snowboarder",
+    "name": "Trick'n Snowboarder"
+  },
+  {
+    "id": "triple-play-2000",
+    "name": "Triple Play 2000"
+  },
+  {
+    "id": "triple-play-2001",
+    "name": "Triple Play 2001"
+  },
+  {
+    "id": "triple-play-97",
+    "name": "Triple Play 97"
+  },
+  {
+    "id": "triple-play-98",
+    "name": "Triple Play 98"
+  },
+  {
+    "id": "triple-play-99",
+    "name": "Triple Play 99"
+  },
+  {
+    "id": "triple-play-baseball",
+    "name": "Triple Play Baseball"
+  },
+  {
+    "id": "true-pinball",
+    "name": "True Pinball"
+  },
+  {
+    "id": "tunnel-b1",
+    "name": "Tunnel B1"
+  },
+  {
+    "id": "turbo-prop-racing",
+    "name": "Turbo Prop Racing"
+  },
+  {
+    "id": "turnabout",
+    "name": "Turnabout"
+  },
+  {
+    "id": "twisted-metal",
+    "name": "Twisted Metal"
+  },
+  {
+    "id": "twisted-metal-2",
+    "name": "Twisted Metal 2"
+  },
+  {
+    "id": "twisted-metal-4",
+    "name": "Twisted Metal 4"
+  },
+  {
+    "id": "twisted-metal-iii",
+    "name": "Twisted Metal III"
+  },
+  {
+    "id": "twisted-metal-small-brawl",
+    "name": "Twisted Metal - Small Brawl"
+  },
+  {
+    "id": "tyco-r-c-assault-with-a-battery",
+    "name": "Tyco R-C - Assault with a Battery"
+  },
+  {
+    "id": "ultimate-8-ball",
+    "name": "Ultimate 8 Ball"
+  },
+  {
+    "id": "ultimate-brain-games",
+    "name": "Ultimate Brain Games"
+  },
+  {
+    "id": "ultimate-fighting-championship",
+    "name": "Ultimate Fighting Championship"
+  },
+  {
+    "id": "um-jammer-lammy",
+    "name": "Um Jammer Lammy"
+  },
+  {
+    "id": "unknown-variable-1-masque-manor",
+    "name": "Unknown Variable 1 - Masque Manor"
+  },
+  {
+    "id": "unknown-variable-2-ravens-ridge",
+    "name": "Unknown Variable 2 - Raven's Ridge"
+  },
+  {
+    "id": "uprising-x",
+    "name": "Uprising X"
+  },
+  {
+    "id": "urban-chaos",
+    "name": "Urban Chaos"
+  },
+  {
+    "id": "v-i-p",
+    "name": "V.I.P."
+  },
+  {
+    "id": "v-tennis",
+    "name": "V-Tennis"
+  },
+  {
+    "id": "vagrant-story",
+    "name": "Vagrant Story"
+  },
+  {
+    "id": "valkyrie-profile",
+    "name": "Valkyrie Profile"
+  },
+  {
+    "id": "vampire-hunter-d",
+    "name": "Vampire Hunter D"
+  },
+  {
+    "id": "vanark",
+    "name": "Vanark"
+  },
+  {
+    "id": "vandal-hearts",
+    "name": "Vandal Hearts"
+  },
+  {
+    "id": "vandal-hearts-ii",
+    "name": "Vandal Hearts II"
+  },
+  {
+    "id": "vanguard-bandits",
+    "name": "Vanguard Bandits"
+  },
+  {
+    "id": "vanishing-point",
+    "name": "Vanishing Point"
+  },
+  {
+    "id": "vegas-games-2000",
+    "name": "Vegas Games 2000"
+  },
+  {
+    "id": "viewpoint",
+    "name": "Viewpoint"
+  },
+  {
+    "id": "vigilante-8",
+    "name": "Vigilante 8"
+  },
+  {
+    "id": "vigilante-8-2nd-offense",
+    "name": "Vigilante 8 - 2nd Offense"
+  },
+  {
+    "id": "virtual-kasparov",
+    "name": "Virtual Kasparov"
+  },
+  {
+    "id": "virtual-pool",
+    "name": "Virtual Pool"
+  },
+  {
+    "id": "virtual-pool-3",
+    "name": "Virtual Pool 3"
+  },
+  {
+    "id": "viva-soccer",
+    "name": "Viva Soccer"
+  },
+  {
+    "id": "vmx-racing",
+    "name": "VMX Racing"
+  },
+  {
+    "id": "vr-baseball-97",
+    "name": "VR Baseball '97"
+  },
+  {
+    "id": "vr-baseball-99",
+    "name": "VR Baseball 99"
+  },
+  {
+    "id": "vr-golf-97",
+    "name": "VR Golf '97"
+  },
+  {
+    "id": "vr-soccer-96",
+    "name": "VR Soccer '96"
+  },
+  {
+    "id": "vr-sports-powerboat-racing",
+    "name": "VR Sports Powerboat Racing"
+  },
+  {
+    "id": "vs",
+    "name": "Vs."
+  },
+  {
+    "id": "walt-disney-world-quest-magical-racing-tour",
+    "name": "Walt Disney World Quest - Magical Racing Tour"
+  },
+  {
+    "id": "walt-disneys-the-jungle-book-rhythm-n-groove",
+    "name": "Walt Disney's The Jungle Book - Rhythm n' Groove"
+  },
+  {
+    "id": "war-gods",
+    "name": "War Gods"
+  },
+  {
+    "id": "warcraft-ii-the-dark-saga",
+    "name": "WarCraft II - The Dark Saga"
+  },
+  {
+    "id": "wargames-defcon-1",
+    "name": "WarGames - Defcon 1"
+  },
+  {
+    "id": "warhammer-dark-omen",
+    "name": "Warhammer - Dark Omen"
+  },
+  {
+    "id": "warhammer-shadow-of-the-horned-rat",
+    "name": "Warhammer - Shadow of the Horned Rat"
+  },
+  {
+    "id": "warhawk-the-red-mercury-missions",
+    "name": "Warhawk - The Red Mercury Missions"
+  },
+  {
+    "id": "warpath-jurassic-park",
+    "name": "Warpath - Jurassic Park"
+  },
+  {
+    "id": "warriors-of-might-and-magic",
+    "name": "Warriors of Might and Magic"
+  },
+  {
+    "id": "warzone-2100",
+    "name": "Warzone 2100"
+  },
+  {
+    "id": "wayne-gretzkys-3d-hockey-98",
+    "name": "Wayne Gretzky's 3D Hockey '98"
+  },
+  {
+    "id": "wcw-backstage-assault",
+    "name": "WCW Backstage Assault"
+  },
+  {
+    "id": "wcw-mayhem",
+    "name": "WCW Mayhem"
+  },
+  {
+    "id": "wcw-nitro",
+    "name": "WCW Nitro"
+  },
+  {
+    "id": "wcw-nwo-thunder",
+    "name": "WCW-nWo Thunder"
+  },
+  {
+    "id": "wcw-vs-the-world",
+    "name": "WCW vs. the World"
+  },
+  {
+    "id": "wheel-of-fortune",
+    "name": "Wheel of Fortune"
+  },
+  {
+    "id": "wheel-of-fortune-2nd-edition",
+    "name": "Wheel of Fortune - 2nd Edition"
+  },
+  {
+    "id": "who-wants-to-be-a-millionaire-2nd-edition",
+    "name": "Who Wants to Be a Millionaire - 2nd Edition"
+  },
+  {
+    "id": "who-wants-to-be-a-millionaire-3rd-edition",
+    "name": "Who Wants to Be a Millionaire - 3rd Edition"
+  },
+  {
+    "id": "wild-9",
+    "name": "Wild 9"
+  },
+  {
+    "id": "wild-arms",
+    "name": "Wild Arms"
+  },
+  {
+    "id": "wild-arms-2",
+    "name": "Wild Arms 2"
+  },
+  {
+    "id": "williams-arcades-greatest-hits",
+    "name": "Williams Arcade's Greatest Hits"
+  },
+  {
+    "id": "wing-commander-iii-heart-of-the-tiger",
+    "name": "Wing Commander III - Heart of the Tiger"
+  },
+  {
+    "id": "wing-commander-iv-the-price-of-freedom",
+    "name": "Wing Commander IV - The Price of Freedom"
+  },
+  {
+    "id": "wipeout",
+    "name": "WipEout"
+  },
+  {
+    "id": "wipeout-3",
+    "name": "WipEout 3"
+  },
+  {
+    "id": "wipeout-xl",
+    "name": "Wipeout XL"
+  },
+  {
+    "id": "woody-woodpecker-racing",
+    "name": "Woody Woodpecker Racing"
+  },
+  {
+    "id": "world-cup-98",
+    "name": "World Cup 98"
+  },
+  {
+    "id": "world-cup-golf-professional-edition",
+    "name": "World Cup Golf - Professional Edition"
+  },
+  {
+    "id": "world-destruction-league-thunder-tanks",
+    "name": "World Destruction League - Thunder Tanks"
+  },
+  {
+    "id": "world-destruction-league-warjetz",
+    "name": "World Destruction League - WarJetz"
+  },
+  {
+    "id": "world-of-dragon-warrior-torneko-the-last-hope",
+    "name": "World of Dragon Warrior - Torneko - The Last Hope"
+  },
+  {
+    "id": "worlds-scariest-police-chases",
+    "name": "World's Scariest Police Chases"
+  },
+  {
+    "id": "worms",
+    "name": "Worms"
+  },
+  {
+    "id": "worms-armageddon",
+    "name": "Worms Armageddon",
+    "known": [
+      {
+        "problem": "no-picture"
+      }
+    ]
+  },
+  {
+    "id": "worms-world-party",
+    "name": "Worms World Party"
+  },
+  {
+    "id": "wreckin-crew-drive-dangerously",
+    "name": "Wreckin Crew - Drive Dangerously"
+  },
+  {
+    "id": "write-away-1",
+    "name": "Write Away 1"
+  },
+  {
+    "id": "write-away-10",
+    "name": "Write Away 10"
+  },
+  {
+    "id": "write-away-2",
+    "name": "Write Away 2"
+  },
+  {
+    "id": "write-away-3",
+    "name": "Write Away 3"
+  },
+  {
+    "id": "write-away-4",
+    "name": "Write Away 4"
+  },
+  {
+    "id": "write-away-5",
+    "name": "Write Away 5",
+    "pictures": false
+  },
+  {
+    "id": "write-away-6",
+    "name": "Write Away 6"
+  },
+  {
+    "id": "write-away-7",
+    "name": "Write Away 7"
+  },
+  {
+    "id": "write-away-8",
+    "name": "Write Away 8"
+  },
+  {
+    "id": "write-away-9",
+    "name": "Write Away 9",
+    "pictures": false
+  },
+  {
+    "id": "wu-tang-shaolin-style",
+    "name": "Wu-Tang - Shaolin Style"
+  },
+  {
+    "id": "wwf-attitude",
+    "name": "WWF Attitude"
+  },
+  {
+    "id": "wwf-in-your-house",
+    "name": "WWF In Your House"
+  },
+  {
+    "id": "wwf-smackdown",
+    "name": "WWF SmackDown!"
+  },
+  {
+    "id": "wwf-smackdown-2-know-your-role",
+    "name": "WWF SmackDown! 2 - Know Your Role"
+  },
+  {
+    "id": "wwf-war-zone",
+    "name": "WWF War Zone"
+  },
+  {
+    "id": "wwf-wrestlemania-the-arcade-game",
+    "name": "WWF WrestleMania - The Arcade Game"
+  },
+  {
+    "id": "x-bladez-inline-skater",
+    "name": "X-Bladez - Inline Skater"
+  },
+  {
+    "id": "x-com-ufo-defense",
+    "name": "X-COM - UFO Defense"
+  },
+  {
+    "id": "x-games-pro-boarder",
+    "name": "X Games Pro Boarder"
+  },
+  {
+    "id": "x-men-children-of-the-atom",
+    "name": "X-Men - Children of the Atom"
+  },
+  {
+    "id": "x-men-mutant-academy",
+    "name": "X-Men - Mutant Academy",
+    "known": [
+      {
+        "problem": "no-picture"
+      }
+    ]
+  },
+  {
+    "id": "x-men-mutant-academy-2",
+    "name": "X-Men - Mutant Academy 2",
+    "known": [
+      {
+        "problem": "no-picture"
+      }
+    ]
+  },
+  {
+    "id": "x-men-vs-street-fighter",
+    "name": "X-Men vs. Street Fighter"
+  },
+  {
+    "id": "xena-warrior-princess",
+    "name": "Xena - Warrior Princess"
+  },
+  {
+    "id": "xenogears",
+    "name": "Xenogears"
+  },
+  {
+    "id": "xevious-3d-g",
+    "name": "Xevious 3D-G+"
+  },
+  {
+    "id": "xs-airboat-racing",
+    "name": "XS Airboat Racing"
+  },
+  {
+    "id": "xs-junior-league-dodgeball",
+    "name": "XS Junior League Dodgeball"
+  },
+  {
+    "id": "xs-junior-league-football",
+    "name": "XS Junior League Football"
+  },
+  {
+    "id": "xs-junior-league-soccer",
+    "name": "XS Junior League Soccer"
+  },
+  {
+    "id": "xs-moto",
+    "name": "XS Moto"
+  },
+  {
+    "id": "you-dont-know-jack",
+    "name": "You Don't Know Jack"
+  },
+  {
+    "id": "you-dont-know-jack-mock-2",
+    "name": "You Don't Know Jack - Mock 2"
+  },
+  {
+    "id": "yu-gi-oh-forbidden-memories",
+    "name": "Yu-Gi-Oh! Forbidden Memories"
+  },
+  {
+    "id": "zero-divide",
+    "name": "Zero Divide"
+  },
+  {
+    "id": "zoboomafoo-leapin-lemurs",
+    "name": "Zoboomafoo - Leapin' Lemurs!"
+  },
+  {
+    "id": "zoop-americas-largest-killer-of-time",
+    "name": "Zoop - America's Largest Killer of Time!"
+  }
+]
