@@ -723,11 +723,13 @@
   },
   {
     "id": "calamity-2-people-and-traditions",
-    "name": "Calamity 2 - People and Traditions"
+    "name": "Calamity 2 - People and Traditions",
+    "pictures": false
   },
   {
     "id": "calamity-3-around-the-world",
-    "name": "Calamity 3 - Around the World"
+    "name": "Calamity 3 - Around the World",
+    "pictures": false
   },
   {
     "id": "calis-geo-tools",
@@ -1456,15 +1458,18 @@
   },
   {
     "id": "every-child-can-succeed-1",
-    "name": "Every Child Can Succeed 1"
+    "name": "Every Child Can Succeed 1",
+    "pictures": false
   },
   {
     "id": "every-child-can-succeed-2",
-    "name": "Every Child Can Succeed 2"
+    "name": "Every Child Can Succeed 2",
+    "pictures": false
   },
   {
     "id": "every-child-can-succeed-3",
-    "name": "Every Child Can Succeed 3"
+    "name": "Every Child Can Succeed 3",
+    "pictures": false
   },
   {
     "id": "every-child-can-succeed-4",
@@ -1480,7 +1485,8 @@
   },
   {
     "id": "every-child-can-succeed-7",
-    "name": "Every Child Can Succeed 7"
+    "name": "Every Child Can Succeed 7",
+    "pictures": false
   },
   {
     "id": "evil-dead-hail-to-the-king",
@@ -1544,7 +1550,8 @@
   },
   {
     "id": "family-connection-a-guide-to-lightspan",
-    "name": "Family Connection - A Guide to Lightspan"
+    "name": "Family Connection - A Guide to Lightspan",
+    "pictures": false
   },
   {
     "id": "family-feud",
@@ -2529,7 +2536,8 @@
   },
   {
     "id": "math-on-the-move-2-multiplication-division-advanced",
-    "name": "Math on the Move! 2 - Multiplication-Division Advanced"
+    "name": "Math on the Move! 2 - Multiplication-Division Advanced",
+    "pictures": false
   },
   {
     "id": "math-on-the-move-2-multiplication-division-intermediate",
@@ -2645,11 +2653,13 @@
   },
   {
     "id": "mona-and-moki-1-drive-me-wild",
-    "name": "Mona & Moki 1 - Drive Me Wild!"
+    "name": "Mona & Moki 1 - Drive Me Wild!",
+    "pictures": false
   },
   {
     "id": "mona-and-moki-2-drive-me-wilder",
-    "name": "Mona & Moki 2 - Drive Me Wilder!"
+    "name": "Mona & Moki 2 - Drive Me Wilder!",
+    "pictures": false
   },
   {
     "id": "monaco-grand-prix",
